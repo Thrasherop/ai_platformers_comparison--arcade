@@ -1,0 +1,75 @@
+3D PLATFORMER, from the claude.ai chat "Procedural 3D First-Person Platformer"
+Aug 5, 2025, 10:34 PM to 10:46 PM Utah time. Exactly the prompt 1 used in Dec 2026.
+Every message Josh sent in that chat, in order:
+
+[2025-08-06 04:34 UTC]
+Please build this: # Procedural 3D First-Person Platformer
+A challenging 3D first-person platformer with procedurally generated levels built with Python and OpenGL.
+## Features
+- First-person 3D movement with jumping and double-jumping
+- Procedurally generated levels with increasing difficulty
+- Multiple enemy types with unique behaviors
+- Environmental hazards and traps
+- Score and progression system
+- Multiple biomes with unique visual themes
+- Linear level progression ensuring a clear path from start to exit
+## Installation
+1. Ensure Python 3.10 or higher is installed
+2. Create and activate a virtual environment:
+```
+python -m venv venv
+.\venv\Scripts\Activate.ps1 # Windows PowerShell
+```
+3. Install dependencies:
+```
+pip install -r requirements.txt
+```
+## How to Play
+Run the game:
+```
+python main.py
+```
+### Controls
+- **WASD**: Move forward/backward/left/right
+- **Space**: Jump (press twice for double jump)
+- **Mouse**: Look around
+- **Left Click**: Attack/Interact
+- **ESC**: Pause menu
+- **R**: Restart level (when dead)
+### Gameplay
+- Navigate through procedurally generated levels
+- Avoid or defeat enemies
+- Collect points and reach the exit
+- Each level increases in difficulty
+- You have 3 lives - use them wisely!
+## Project Structure
+- `main.py` - Entry point and main game loop
+- `engine/` - Core game engine components
+- `renderer.py` - OpenGL rendering system
+- `camera.py` - First-person camera controller
+- `input_handler.py` - Keyboard and mouse input
+- `game/` - Game logic and mechanics
+- `player.py` - Player controller and physics
+- `level_generator.py` - Procedural level generation
+- `enemies.py` - Enemy AI and behaviors
+- `platforms.py` - Platform types and behaviors
+- `game_state.py` - Game state management
+- `ui/` - User interface components
+- `hud.py` - In-game HUD
+- `menu.py` - Main and pause menus
+- `assets/` - Game assets
+- `shaders/` - GLSL shader files
+- `textures/` - Texture images
+I don't want a skeleton, I want an actually playable mvp. No fancy graphics needed
+
+[2025-08-06 04:42 UTC]
+Not bad, but "forwards" and "backwards" doesn't change based on the camera. Like, w goes forward, but if I look to the right and hit w, it goes left. 
+
+Also, I cannot move whilst on the platforms. I have to jump in order to move; its almost like collision detection is blocking me.
+
+[2025-08-06 04:44 UTC]
+Both fixed, a & d are backwards; a goes right.
+
+[2025-08-06 04:45 UTC]
+I'm now glued to the ground again
+

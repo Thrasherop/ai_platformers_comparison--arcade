@@ -1,0 +1,17 @@
+# Rebuilt by the launcher the first time a game is played
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.godot/
+
+# Too big for GitHub (100 MB limit). Put godot.exe (4.7) in .godot-engine/
+.godot-engine/
+build/
+
+# The games are here unzipped
+*.zip
+
+# Local leftovers
+*.log
+/notes.tmp

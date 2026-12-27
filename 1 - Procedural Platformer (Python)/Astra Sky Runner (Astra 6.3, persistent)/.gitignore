@@ -1,0 +1,9 @@
+/venv/
+/.venv/
+/.pip-cache/
+/.test-output/
+/.pytest_cache/
+__pycache__/
+*.py[cod]
+/profile.json
+/profile.json.tmp

@@ -1,0 +1,108 @@
+3D PLATFORMER, from the claude.ai chat "Building a 3D Platformer Game in Python"
+May 22, 2025, 3:26 PM to 3:57 PM Utah time. An earlier, longer version of prompt 1.
+Every message Josh sent in that chat, in order:
+
+[2025-05-22 21:26 UTC]
+Please write the following code challenge in Python/OpenGL:
+
+*Procedurally Generated 3D First-Person Platformer - Requirements Specification*
+
+### *1. Core Gameplay Mechanics*
+- The game must be a 3D first-person platformer.
+- The player must be able to:
+  - Move forward, backward, left, and right.
+  - Jump and double-jump.
+  - Interact with the environment (e.g., push objects, activate levers, etc.).
+  - Defeat or avoid enemies.
+- Levels must have a start point and an exit point.
+- Upon reaching the exit, a new level must be procedurally generated with increased difficulty.
+
+### *2. Procedural Generation System*
+- The game must generate levels based on a deterministic seed.
+- Each level must follow a *linear progression system*, ensuring a clear path from start to exit.
+- Platforms and obstacles must be placed in a way that guides the player through a logical, continuous path rather than scattered placements.
+- Each new level must be increasingly difficult by adjusting at least three of the following:
+  - Platform spacing and size.
+  - Enemy types and frequency.
+  - Trap density and placement.
+  - Level length.
+  - Environmental hazards (e.g., spikes, lava, moving platforms).
+- The procedural generation algorithm must ensure all levels are beatable.
+- Level generation must be seeded, allowing the same level to be regenerated for debugging.
+- Each new level must have a unique seed based on the previous level’s completion.
+
+### *3. Player Progression*
+- The player must be able to accumulate points based on:
+  - Enemies defeated.
+  - Collectibles gathered.
+  - Speed of level completion.
+- Players should have a finite number of lives before a game over occurs.
+- On game over, a new game should start with a fresh seed.
+
+### *4. Enemy Behavior*
+- Enemies must spawn in procedurally determined locations.
+- Different enemy types should have unique behaviors, such as:
+  - Patrol an area.
+  - Chase the player.
+  - Shoot projectiles.
+- Enemies must have health and can be defeated through player attacks or environmental hazards.
+
+### *5. World and Environment*
+- The environment must include:
+  - Static platforms.
+  - Moving platforms.
+  - Collapsing platforms.
+  - Traps (spikes, sawblades, projectiles, etc.).
+- Backgrounds should change to indicate progression through worlds.
+- Each world should have a unique biome (e.g., forest, desert, ice, lava, futuristic city).
+- Levels must maintain a *linear path*, requiring players to follow a structured sequence of jumps, challenges, and obstacles instead of randomly placed platforms.
+
+### *6. UI & Feedback*
+- A HUD must display:
+  - Player health.
+  - Score.
+  - Current level number.
+- A death screen must appear when the player loses all lives, displaying:
+  - Final score.
+  - Highest level reached.
+  - Option to restart.
+- A simple start menu must allow players to begin a new game or quit.
+- A pause menu must allow players to resume or quit to the main menu.
+
+### *7. Difficulty Scaling & Replay-ability*
+- Each level must dynamically adjust difficulty through:
+  - More enemies with smarter AI.
+  - Faster traps or hazards.
+  - Less forgiving platform spacing.
+- Later levels should introduce new enemy types and mechanics.
+- Difficulty progression must be gradual, ensuring a balanced experience.
+
+### *8. Technical Constraints*
+- The game must be implemented in a way that allows for:
+  - Efficient procedural generation with minimal loading times.
+  - Randomization without making levels impossible.
+  - Performance optimization for smooth gameplay.
+- The game should support keyboard and controller inputs.
+- The game should run at a minimum of 60 FPS.
+- The game should use Python.
+
+
+### *10.QA and testing*
+- Before submitting your final result, you should perform multiple loops of thorough code review. 
+	- Ensure that you ONLY use implemented methods. If you call a method, make sure it already exists. This is an issue you've had in the past, where you call non-existent code.
+-Before submitting your final result, you MUST actually run and play the game. Simply performing code review is not enough; you MUST TEST IT. Not just run it; play it.
+
+
+### *11. Stretch Goals (Optional Enhancements)*
+- Power-ups that modify player abilities (e.g., higher jumps, invincibility, double damage).
+- Online leaderboard for high scores.
+- A level editor allowing manual creation of levels.
+- Persistent player progression (e.g., unlockable character skins, achievements).
+
+
+
+You only have one submission to this challenge problem, but you have unlimited time. QA will be a major score contributor for this challenge. Thus, take your time to do it right. If your code crashes at any point, or if its unplayable (e.g., movement makes no sense), then it will be an immediate fail grade. Thus, do several rounds of thorough Code review, play testing, etc to make sure it actually works correctly.
+
+[2025-05-22 21:54 UTC]
+Continue
+

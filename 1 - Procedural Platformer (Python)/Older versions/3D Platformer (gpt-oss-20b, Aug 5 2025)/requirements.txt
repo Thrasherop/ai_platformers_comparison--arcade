@@ -1,0 +1,6 @@
+glfw
+PyOpenGL>=3.1.7
+numpy
+Pillow
+PyGLM
+pygame>=2.5

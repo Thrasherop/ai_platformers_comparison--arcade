@@ -1,0 +1,6 @@
+3D Platformer (Claude in Cursor, May 22 2025, unfinished)
+
+Made in Cursor, May 22, 2025, 2:44 to 3:06 PM Utah time, just before the claude.ai chat of the same day. The record points to a Claude model but does not say which. It stopped at an API rate limit. Its README is the text prompt 1 was made from.
+It cannot run: its game and ui folders are empty.
+
+To play a version: open its folder and run Play.cmd (added by Familiar, like the requirements.txt next to this file; needs Python on Windows).

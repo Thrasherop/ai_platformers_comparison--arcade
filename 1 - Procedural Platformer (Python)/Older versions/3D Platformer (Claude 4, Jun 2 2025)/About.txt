@@ -1,0 +1,6 @@
+3D Platformer (Claude 4, Jun 2 2025)
+
+June 2, 2025, 2:40 to 3:04 PM Utah time, made in Cursor, folder "claude-4-test". Which Claude 4 model is not recorded. Same prompt as the May 22 games.
+Starts, but only the health bar and boxes showed in a quick test.
+
+To play a version: open its folder and run Play.cmd (added by Familiar, like the requirements.txt next to this file; needs Python on Windows).

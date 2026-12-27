@@ -1,0 +1,1402 @@
+{
+  "about": "Metadata for every platformer in this folder. null means not recorded or not checked. Nothing here is guessed; estimates say so.",
+  "written": "2026-12-26",
+  "times": "Utah local time",
+  "how_to_read": {
+    "prompt_changes": "word-by-word differences from prompt 1 (or prompt 2, or the May 2025 prompt where noted), ignoring spacing and code-block marks; [] means identical; null means the prompt is unknown",
+    "messages_until_it_started": "messages Josh or Familiar sent before a version opened without crashing. Opening is not the same as playing well.",
+    "runs": "whether the latest version opened in a test on Dec 26, 2026",
+    "thinking_seconds_estimate": "time between log entries just before each thinking step ended",
+    "size": "code only, no assets; tests included"
+  },
+  "games": [
+    {
+      "name": "procedural-platformer (unfinished)",
+      "zip": "1 - Procedural Platformer (Python)/Older versions/3D Platformer (Claude in Cursor, May 22 2025, unfinished).zip",
+      "prompt_group": "earlier, longer prompt (origin of prompt 1)",
+      "model": "Claude (exact model unknown)",
+      "model_source": "tool-call IDs in Cursor have the form Claude models use",
+      "reasoning_setting": null,
+      "reasoning_source": "not recorded",
+      "made_with": "Cursor",
+      "started": "2025-05-22 14:44:29",
+      "finished": "2025-05-22 15:06:59",
+      "prompt_changes": [],
+      "prompt_changes_note": "[] here means identical to the May 22 claude.ai prompt. The README it wrote became prompt 1.",
+      "messages_until_it_started": null,
+      "messages_total": 4,
+      "thinking": {
+        "thinking_seconds": 21.7,
+        "per_message_seconds": [
+          11.5,
+          1.8,
+          4.3,
+          4.1
+        ],
+        "source": "recorded by Cursor"
+      },
+      "rounds": [
+        {
+          "sent": "2025-05-22T14:44:29-06:00",
+          "message": "(the prompt)",
+          "thinking_seconds": 11.5,
+          "reply_seconds": 85.3
+        },
+        {
+          "sent": "2025-05-22T14:48:04-06:00",
+          "message": "Please use a venv",
+          "thinking_seconds": 1.8,
+          "reply_seconds": 36.1
+        },
+        {
+          "sent": "2025-05-22T14:57:38-06:00",
+          "message": "Got rate limited. Continue",
+          "thinking_seconds": 4.3,
+          "reply_seconds": 79.5
+        },
+        {
+          "sent": "2025-05-22T15:06:30-06:00",
+          "message": "Alright, I swapped API keys to stop the rate limiting. Try one more time. Camera.py might have been cut off.",
+          "thinking_seconds": 4.1,
+          "reply_seconds": 28.9
+        }
+      ],
+      "runs": false,
+      "run_notes": "Stopped by an API rate limit: the game and ui folders are empty.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 660,
+        "code_files": 5,
+        "lines_by_type": {
+          "py": 660
+        }
+      }
+    },
+    {
+      "name": "3D Platformer",
+      "zip": "1 - Procedural Platformer (Python)/Older versions/3D Platformer (Claude, May 22 2025).zip",
+      "prompt_group": "earlier, longer prompt",
+      "model": "Claude (exact model unknown)",
+      "model_source": "claude.ai export does not name the model",
+      "reasoning_setting": null,
+      "reasoning_source": "not recorded",
+      "made_with": "claude.ai chat \"Building a 3D Platformer Game in Python\"",
+      "started": "2025-05-22 15:26:01",
+      "finished": "2025-05-22 15:57:25",
+      "prompt_changes": null,
+      "prompt_changes_note": "A different text: an 11-section requirements specification (4,877 characters) instead of the README. Full text in the zip, messages.txt.",
+      "messages_until_it_started": 1,
+      "messages_total": 2,
+      "thinking": "No thinking in the export; replies began 1 to 2 seconds after each message.",
+      "rounds": [
+        {
+          "sent": "2025-05-22 15:26:01",
+          "message": "(the prompt)",
+          "seconds_to_first_word": 1.3,
+          "reply_seconds": 148,
+          "thinking_blocks": 0
+        },
+        {
+          "sent": "2025-05-22 15:54:37",
+          "message": "Continue",
+          "seconds_to_first_word": 2.0,
+          "reply_seconds": 168,
+          "thinking_blocks": 0
+        }
+      ],
+      "runs": true,
+      "run_notes": "The first reply stopped partway, so Josh sent \"Continue\" 26 minutes later. Both versions start.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 951,
+        "code_files": 2,
+        "lines_by_type": {
+          "py": 951
+        }
+      }
+    },
+    {
+      "name": "claude-4-test",
+      "zip": "1 - Procedural Platformer (Python)/Older versions/3D Platformer (Claude 4, Jun 2 2025).zip",
+      "prompt_group": "earlier, longer prompt",
+      "model": "Claude 4 (which one is unknown)",
+      "model_source": "folder name; tool-call IDs in Cursor have the form Claude models use",
+      "reasoning_setting": null,
+      "reasoning_source": "not recorded",
+      "made_with": "Cursor",
+      "started": "2025-06-02 14:39:41",
+      "finished": "2025-06-02 15:04:55",
+      "prompt_changes": [],
+      "prompt_changes_note": "[] here means identical to the May 22 claude.ai prompt.",
+      "messages_until_it_started": 1,
+      "messages_total": 1,
+      "thinking": {
+        "thinking_seconds": 5.1,
+        "per_message_seconds": [
+          5.1
+        ],
+        "source": "recorded by Cursor"
+      },
+      "rounds": [
+        {
+          "sent": "2025-06-02T14:39:41-06:00",
+          "message": "(the prompt)",
+          "thinking_seconds": 5.1,
+          "reply_seconds": 1514.1
+        }
+      ],
+      "runs": true,
+      "run_notes": "Starts; only the health bar and boxes were visible in a quick test. The chat ended with \"User aborted request\" while it was testing the game.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 1732,
+        "code_files": 11,
+        "lines_by_type": {
+          "py": 1732
+        }
+      }
+    },
+    {
+      "name": "3D Platformer",
+      "zip": "1 - Procedural Platformer (Python)/Older versions/3D Platformer (ChatGPT, Jul 23 2025).zip",
+      "prompt_group": "prompt 1, slightly different",
+      "model": "ChatGPT (exact model unknown)",
+      "model_source": "the app does not name the model",
+      "reasoning_setting": null,
+      "reasoning_source": "not recorded",
+      "made_with": "ChatGPT chat \"Implement platformer game\", working in its own environment",
+      "started": "2025-07-23 20:44",
+      "finished": "2025-07-23 21:12",
+      "prompt_changes": [
+        {
+          "prompt_1": "build this:",
+          "this_run": "implement this platformer in Python."
+        },
+        {
+          "prompt_1": "",
+          "this_run": "Perform thorough testing of the game before finishing."
+        },
+        {
+          "prompt_1": "don't",
+          "this_run": ""
+        },
+        {
+          "prompt_1": "skeleton, I want an actually playable mvp. No fancy graphics needed",
+          "this_run": "completed project, so make sure to take your time."
+        }
+      ],
+      "prompt_changes_note": null,
+      "messages_until_it_started": 1,
+      "messages_total": 7,
+      "thinking": "The app shows working times, not thinking times.",
+      "rounds": [
+        {
+          "message": "(the prompt)",
+          "worked": "6 minutes",
+          "result": "zip 1, 20:51"
+        },
+        {
+          "message": "Did... you even try to run it? Its totally broken; to the point I don't even know what is happening. Play it and complete a few levels without bugs before handing it off back to me.",
+          "worked": "time not shown"
+        },
+        {
+          "message": "Please proceed. Do not ask any additional follow-up questions.",
+          "worked": "2 minutes",
+          "result": "zip 2, 21:00"
+        },
+        {
+          "message": "I still can't like... look around. I can kinda move, But not looking around I can't tell if I'mm in anything other than a blue void. TEST IT. PLay it. Don't return until you've *actually played it*",
+          "worked": "6 seconds"
+        },
+        {
+          "message": "Please proceed. Do not ask any additional follow-up questions.",
+          "worked": "stopped after 45 seconds"
+        },
+        {
+          "message": "Ah! Those arrow keys were the issue. it should use the mouse for looking around, not arrow keys, silly. [...] Finally, the objects and platforms aren't loading super right.",
+          "worked": "7 seconds"
+        },
+        {
+          "message": "Please proceed. Do not ask any additional follow-up questions.",
+          "worked": "1 minute",
+          "result": "zip 3, 21:12"
+        }
+      ],
+      "runs": true,
+      "run_notes": "All 3 versions start today, but Josh called the first one totally broken when it was new. 3 of the 7 messages were only \"Please proceed\". Drawn with tkinter, not OpenGL.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 1090,
+        "code_files": 12,
+        "lines_by_type": {
+          "py": 1090
+        }
+      }
+    },
+    {
+      "name": "procedural-platformer-gptoss20b (Ollama)",
+      "zip": "1 - Procedural Platformer (Python)/Older versions/3D Platformer (gpt-oss-20b, Aug 5 2025).zip",
+      "prompt_group": "prompt 1, slightly different",
+      "model": "gpt-oss-20b",
+      "model_source": "Ollama chat database",
+      "reasoning_setting": null,
+      "reasoning_source": "not recorded",
+      "made_with": "Ollama app; Cursor was used to put its code into files",
+      "started": "2025-08-05 16:07:36",
+      "finished": "2025-08-05 19:54:51",
+      "prompt_changes": [
+        {
+          "prompt_1": "I don't want a skeleton, I want an actually playable mvp. No fancy graphics needed",
+          "this_run": ""
+        }
+      ],
+      "prompt_changes_note": null,
+      "messages_until_it_started": 5,
+      "messages_total": 8,
+      "thinking": {
+        "thinking_seconds": 1933.9,
+        "per_message_seconds": [
+          13.6,
+          32.3,
+          109.4,
+          382.4,
+          61.1,
+          416.9,
+          918.2,
+          null
+        ],
+        "source": "recorded by Ollama app"
+      },
+      "rounds": [
+        {
+          "sent": "2025-08-05 16:07:36.2085189-06:00",
+          "message": "(the prompt)",
+          "thinking_seconds": 13.6,
+          "reply_seconds": 113.2
+        },
+        {
+          "sent": "2025-08-05 16:09:30.1649356-06:00",
+          "message": "I want you to build the entire thing with all the requirements, not just a skeleton.",
+          "thinking_seconds": 32.3,
+          "reply_seconds": 757.6
+        },
+        {
+          "sent": "2025-08-05 16:41:05.8063792-06:00",
+          "message": "(.venv) PS C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b> py main.py\nTraceback (most recent call last):\n  File \"C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b\\main.py\", line 11, in <module>\n    from game.game_state import GameState\nImportError: cannot import name 'GameState' from 'game.game_state' (C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b\\game\\game_state.py)\n(.venv) PS C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b> \n\nI'm noticing you never provided contents for game_state.py, nor any of the __init__.py files",
+          "thinking_seconds": 109.4,
+          "reply_seconds": 1050.6
+        },
+        {
+          "sent": "2025-08-05 17:13:06.5409031-06:00",
+          "message": "Got another error:\n\n```\n(.venv) PS C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b> py main.py\nTraceback (most recent call last):\n  File \"C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b\\main.py\", line 48, in <module>\n    hud_shader = create_quad_shader()\n  File \"C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b\\ui\\menu.py\", line 28, in create_quad_shader\n    return load_shader(vert_src, frag_src)\n  File \"C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b\\engine\\utils.py\", line 8, in load_shader\n    with open(vertex_path, \"r\") as f:\nOSError: [Errno 22] Invalid argument: '\\n    #version 330 core\\n    layout(location = 0) in vec2 aPos;\\n    layout(location = 1) in vec2 aTex;\\n    uniform vec2 offset;\\n    uniform float scale;\\n    out vec2 TexCoord;\\n    void main()\\n    {\\n        vec2 pos = aPos * scale + offset;\\n        gl_Position = vec4(pos, 0.0, 1.0);\\n        TexCoord = aTex;\\n    }\\n    '\n(.venv) PS C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b> \n```\n\nTake a moment to think through this clearly. Determine the root cause of the issue, then create a plan for fixing it, review your plan,  and loop until you feel your plan is concrete. Then, only once you've done those and feel ready, should you implement your solution. \n\nYou *don't* need to re-output the entire codebase again, just the files that require changes. When you do change a file, output the entire file (no laziness here) such that I can copy and paste it. Don't let this scare you from changing many or all of the files; just know you don't need to output unchanged files. \n\nTake your time. Be methodical.",
+          "thinking_seconds": 382.4,
+          "reply_seconds": 1213.0
+        },
+        {
+          "sent": "2025-08-05 17:41:49.8856769-06:00",
+          "message": "Another error:\n\n```\n(.venv) PS C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b> py main.py\nTraceback (most recent call last):\n  File \"C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b\\.venv\\lib\\site-packages\\OpenGL\\latebind.py\", line 43, in __call__\n    return self._finalCall( *args, **named )\nTypeError: 'NoneType' object is not callable\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b\\main.py\", line 213, in <module>\n    hud.draw_text(' ', -0.9 + i * 0.12, 0.8, 0.1)\n  File \"C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b\\ui\\hud.py\", line 52, in draw_text\n    glDrawElements(GL_TRIANGLES, 6, GL_UNSIGNED_INT, None)\n  File \"C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b\\.venv\\lib\\site-packages\\OpenGL\\latebind.py\", line 47, in __call__\n    return self._finalCall( *args, **named )\n  File \"C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b\\.venv\\lib\\site-packages\\OpenGL\\wrapper.py\", line 861, in wrapperCall\n    result = wrappedOperation( *cArguments )\n  File \"C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b\\.venv\\lib\\site-packages\\OpenGL\\platform\\baseplatform.py\", line 415, in __call__\n    return self( *args, **named )\nOSError: exception: access violation reading 0x0000000000000000\n(.venv) PS C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b> \n```\n\nSlow it down. Look over your code for bugs. So far we haven't even been able to run the game. Think carefully. \n\nAlso, you don't currently have access to write to the files; so just output like you've been doing and I'll copy it over. ",
+          "thinking_seconds": 61.1,
+          "reply_seconds": 1228.0
+        },
+        {
+          "sent": "2025-08-05 18:12:05.8402936-06:00",
+          "message": "It successfully ran this time; good job. However, its not working. All I see is a sky-blue screen, with 4 tiny triangles in the top left area. No console output. Escape, mouse, any input at all, does nothing. Take a look at your game logic. Try and figure out why its not doing anything or showing anything meaningful. ",
+          "thinking_seconds": 416.9,
+          "reply_seconds": 1860.6
+        },
+        {
+          "sent": "2025-08-05 18:50:55.7329614-06:00",
+          "message": "Aha! I can look around! Couple issues though:\n\n1) Looking Up/down is inverted.So mouse up looks down. Left/right is fine, just up/down.\n2) Movement isn't working; WASD and space do nothing.\n3) The platforms all seem to be on top of each other. It looks like there is just one platform, but based on graphical things it almost looks like they are all clipping into the same spot. ",
+          "thinking_seconds": 918.2,
+          "reply_seconds": 2569.6
+        },
+        {
+          "sent": "2025-08-05 19:54:51.7164809-06:00",
+          "message": "That fixed the camera, but movement and the platforms overlapping is still a thing",
+          "thinking_seconds": null,
+          "reply_seconds": null
+        }
+      ],
+      "runs": true,
+      "run_notes": "Folders 1 and 2 in the zip. Josh wrote \"It successfully ran this time\" in message 6. The last message has no stored reply.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 767,
+        "code_files": 17,
+        "lines_by_type": {
+          "frag": 33,
+          "vert": 20,
+          "py": 714
+        }
+      }
+    },
+    {
+      "name": "procedural-platformer-gptoss20b (LM Studio)",
+      "zip": "1 - Procedural Platformer (Python)/Older versions/3D Platformer (gpt-oss-20b, Aug 5 2025).zip",
+      "prompt_group": "prompt 1",
+      "model": "gpt-oss-20b",
+      "model_source": "LM Studio chat file",
+      "reasoning_setting": "high",
+      "reasoning_source": "LM Studio chat file",
+      "made_with": "LM Studio",
+      "started": "2025-08-05 21:28:58",
+      "finished": "2025-08-05 22:32:31",
+      "prompt_changes": [],
+      "prompt_changes_note": null,
+      "messages_until_it_started": 5,
+      "messages_total": 5,
+      "thinking": {
+        "thinking_seconds": 485.0,
+        "per_message_seconds": [
+          248.0,
+          20.2,
+          195.0,
+          17.0,
+          4.8
+        ],
+        "source": "recorded by LM Studio"
+      },
+      "rounds": [
+        {
+          "sent": null,
+          "message": "(the prompt)",
+          "thinking_seconds": 248.0,
+          "reply_seconds": null
+        },
+        {
+          "sent": null,
+          "message": "Sorry to interrupt. Halfway through hud.py the UI broke. Please continue, including re-outputting hud.py",
+          "thinking_seconds": 20.2,
+          "reply_seconds": null
+        },
+        {
+          "sent": null,
+          "message": "I'm still missing main.py. If you realize there is a bug in the other files, feel free to update them. ",
+          "thinking_seconds": 195.0,
+          "reply_seconds": null
+        },
+        {
+          "sent": null,
+          "message": "(.venv) PS C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b> py main.py\npygame 2.6.1 (SDL 2.28.4, Python 3.10.11)\nHello from the pygame community. https://www.pygame.org/contribute.html\nTraceback (most recent call last):\n  File \"C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b\\main.py\", line 11, in <module>\n    from hud import HUD\n  File \"C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b\\hud.py\", line 5, in <module>\n    from renderer import orthographic\nImportError: cannot import name 'orthographic' from 'renderer' (C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b\\renderer.py)\n(.venv) PS C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b> ",
+          "thinking_seconds": 17.0,
+          "reply_seconds": null
+        },
+        {
+          "sent": null,
+          "message": "(.venv) PS C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b> py main.py\npygame 2.6.1 (SDL 2.28.4, Python 3.10.11)\nHello from the pygame community. https://www.pygame.org/contribute.html\nTraceback (most recent call last):\n  File \"C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b\\main.py\", line 148, in <module>\n    glClearColor(0.5, 0.7, 1.0, 1.0)   # light blue sky\nNameError: name 'glClearColor' is not defined\n(.venv) PS C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer-gptoss20b> \n\nIt started to run then immediately crashed",
+          "thinking_seconds": 4.8,
+          "reply_seconds": null
+        }
+      ],
+      "runs": true,
+      "run_notes": "Folder 3 in the zip. A separate 2-message try just before it, with a slightly different ending, was cut off.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 751,
+        "code_files": 9,
+        "lines_by_type": {
+          "py": 751
+        }
+      }
+    },
+    {
+      "name": "procedural-platformer_gpt-oss20b_copilot",
+      "zip": "1 - Procedural Platformer (Python)/Older versions/3D Platformer (o4-mini in Copilot, Aug 5 2025).zip",
+      "prompt_group": "prompt 1, slightly different",
+      "model": "o4-mini",
+      "model_source": "VS Code Copilot session; the folder name wrongly says gpt-oss-20b",
+      "reasoning_setting": null,
+      "reasoning_source": "not recorded",
+      "made_with": "VS Code Copilot Chat, edit mode",
+      "started": "2025-08-05 20:22:53",
+      "finished": "2025-08-05 20:29:12",
+      "prompt_changes": [
+        {
+          "prompt_1": "I don't want a skeleton, I want an actually playable mvp. No fancy graphics needed",
+          "this_run": ""
+        }
+      ],
+      "prompt_changes_note": null,
+      "messages_until_it_started": null,
+      "messages_total": 5,
+      "thinking": null,
+      "rounds": [
+        {
+          "sent": "2025-08-05T20:22:53-06:00",
+          "message": "(the prompt)",
+          "thinking_seconds": null,
+          "reply_seconds": 15.252
+        },
+        {
+          "sent": "2025-08-05T20:24:02-06:00",
+          "message": "I don't want you to just create the scaffolding; I want you to create the full app. ",
+          "thinking_seconds": null,
+          "reply_seconds": 56.102
+        },
+        {
+          "sent": "2025-08-05T20:26:42-06:00",
+          "message": "(.venv) PS C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer_gpt-oss20b_copilot> py main.py\r\nTraceback (most recent call last):\r\n  File \"C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer_gpt-oss20b_copilot\\main.py\", line 1, in <module>\r\n    import glfw\r\n  File \"C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer_gpt-oss20b_copilot\\.venv\\Lib\\site-packages\\glfw\\__init__.py\", line 43, in <module>\r\n    raise ImportError(\"Failed to load GLFW3 shared library.\")\r\nImportError: Failed to load GLFW3 shared library.\r\n(.venv) PS C:\\Users\\<user>\\Desktop\\vscode\\experiments\\procedural-platformer_gpt-oss20b_copilot> ",
+          "thinking_seconds": null,
+          "reply_seconds": 9.946
+        },
+        {
+          "sent": "2025-08-05T20:27:45-06:00",
+          "message": "do it without having to download new libraries",
+          "thinking_seconds": null,
+          "reply_seconds": 18.511
+        },
+        {
+          "sent": "2025-08-05T20:28:40-06:00",
+          "message": "thats not what I said. I said do it without that library. I have had other AI's do it just fine without needing new DLLs",
+          "thinking_seconds": null,
+          "reply_seconds": 32.315
+        }
+      ],
+      "runs": false,
+      "run_notes": "Never started: the final main.py has an IndentationError.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 276,
+        "code_files": 9,
+        "lines_by_type": {
+          "py": 276
+        }
+      }
+    },
+    {
+      "name": "3D Platformer",
+      "zip": "1 - Procedural Platformer (Python)/Older versions/3D Platformer (Claude Sonnet 4, Aug 5 2025).zip",
+      "prompt_group": "prompt 1",
+      "model": "Claude Sonnet 4",
+      "model_source": "folder name claude_sonnet_4; its code is identical to the chat",
+      "reasoning_setting": null,
+      "reasoning_source": "not recorded",
+      "made_with": "claude.ai chat \"Procedural 3D First-Person Platformer\"",
+      "started": "2025-08-05 22:34:09",
+      "finished": "2025-08-05 22:46:00",
+      "prompt_changes": [],
+      "prompt_changes_note": null,
+      "messages_until_it_started": 1,
+      "messages_total": 4,
+      "thinking": "No thinking in the export; replies began 1 to 2 seconds after each message.",
+      "rounds": [
+        {
+          "sent": "2025-08-05 22:34:09",
+          "message": "(the prompt)",
+          "seconds_to_first_word": 1.1,
+          "reply_seconds": 69,
+          "thinking_blocks": 0
+        },
+        {
+          "sent": "2025-08-05 22:42:57",
+          "message": "Not bad, but \"forwards\" and \"backwards\" doesn't change based on the camera. Like, w goes forward, but if I look to the right and hit w, it goes left. \n\nAlso, I cannot move whilst on the platforms. I have to jump in order to move; its almost like collision detection is blocking me.",
+          "seconds_to_first_word": 1.2,
+          "reply_seconds": 27,
+          "thinking_blocks": 0
+        },
+        {
+          "sent": "2025-08-05 22:44:59",
+          "message": "Both fixed, a & d are backwards; a goes right.",
+          "seconds_to_first_word": 1.1,
+          "reply_seconds": 9,
+          "thinking_blocks": 0
+        },
+        {
+          "sent": "2025-08-05 22:45:46",
+          "message": "I'm now glued to the ground again",
+          "seconds_to_first_word": 1.7,
+          "reply_seconds": 14,
+          "thinking_blocks": 0
+        }
+      ],
+      "runs": true,
+      "run_notes": "Started on the first reply. The 3 later messages fixed movement and getting stuck.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 544,
+        "code_files": 1,
+        "lines_by_type": {
+          "py": 544
+        }
+      }
+    },
+    {
+      "name": "fps_platformer_mvp",
+      "zip": "1 - Procedural Platformer (Python)/Older versions/3D Platformer (ChatGPT o3, Aug 5 2025).zip",
+      "prompt_group": "prompt 1",
+      "model": "o3",
+      "model_source": "folder name in the error Josh pasted",
+      "reasoning_setting": null,
+      "reasoning_source": "not recorded",
+      "made_with": "ChatGPT chat \"Playable 3D Platformer MVP\"",
+      "started": "2025-08-05 22:34",
+      "finished": "2025-08-05 23:04",
+      "prompt_changes": [],
+      "prompt_changes_note": null,
+      "messages_until_it_started": 2,
+      "messages_total": 2,
+      "thinking": {
+        "per_reply_seconds": [
+          57,
+          10
+        ],
+        "source": "shown in the ChatGPT app"
+      },
+      "rounds": [
+        {
+          "message": "(the prompt)",
+          "thought_seconds": 57,
+          "result": "crashed at start"
+        },
+        {
+          "message": "(pasted the crash: 'LevelGenerator' object has no attribute 'camera_ref')",
+          "thought_seconds": 10,
+          "result": "starts"
+        }
+      ],
+      "runs": true,
+      "run_notes": "Starts, but the screen is almost all black: its code clears the camera perspective every frame. The copy on disk also has 3 changed start-position and view lines (23:03 to 23:04) that are not in the chat.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 325,
+        "code_files": 15,
+        "lines_by_type": {
+          "py": 325
+        }
+      }
+    },
+    {
+      "name": "platformer_gpt5_cursor",
+      "zip": "1 - Procedural Platformer (Python)/Older versions/3D Platformer (GPT-5 in Cursor, Aug 7 2025).zip",
+      "prompt_group": "prompt 1",
+      "model": "GPT-5",
+      "model_source": "Cursor chat database",
+      "reasoning_setting": null,
+      "reasoning_source": "not recorded",
+      "made_with": "Cursor, agent mode, max mode off",
+      "started": "2025-08-07 14:01:28",
+      "finished": "2025-08-07 14:51:33",
+      "prompt_changes": [],
+      "prompt_changes_note": null,
+      "messages_until_it_started": 1,
+      "messages_total": 5,
+      "thinking": {
+        "thinking_seconds": 546.6,
+        "per_message_seconds": [
+          346.2,
+          200.4
+        ],
+        "source": "recorded by Cursor"
+      },
+      "rounds": [
+        {
+          "sent": "2025-08-07T14:06:49-06:00",
+          "message": "(the prompt)",
+          "thinking_seconds": 346.2,
+          "reply_seconds": 672.3,
+          "tokens": [
+            {
+              "input": 27578,
+              "output": 30214
+            }
+          ]
+        },
+        {
+          "sent": "2025-08-07T14:37:23-06:00",
+          "message": "Some notes:\n\nThe mouse is inverted in both axis. So moving the mouse right looks left, moving mouse up looks down. Additionally, after playing a bit WASD also gets desynced.\n\nAlso, the collision detection is causing issues. Trying to move on a platform teleports you to the side or below, blocks you from moving, etc. \n\nPlease reconsider your codebase and methods. I want you to upgrade the collision detection to a new, far more robust algorithm. Take your time and do it right.",
+          "thinking_seconds": 200.4,
+          "reply_seconds": 850.4,
+          "tokens": [
+            {
+              "input": 43846,
+              "output": 228
+            }
+          ]
+        }
+      ],
+      "runs": false,
+      "run_notes": "Josh could play it after the first prompt. Two of the 5 messages were resends (the prompt and the notes), one was a pasted import error; the replies to 3 are lost. The original does not start on Python 3.11 or newer; the included fixed copy does.",
+      "changed_by_familiar": [
+        "player.py: position and velocity defaults made with field(default_factory=...) in a separate copy; the original is included untouched"
+      ],
+      "size": {
+        "code_lines": 1148,
+        "code_files": 13,
+        "lines_by_type": {
+          "py": 1148
+        }
+      }
+    },
+    {
+      "name": "SKYBOUND",
+      "zip": "1 - Procedural Platformer (Python)/SKYBOUND (Astra 6.3, medium).zip",
+      "prompt_group": "prompt 1",
+      "model": "GPT-6.3 Astra",
+      "model_source": "session log",
+      "reasoning_setting": "medium",
+      "reasoning_source": "medium is the model's default; the log records no setting",
+      "made_with": "Codex",
+      "started": "2026-12-26 12:11:40",
+      "finished": "2026-12-26 12:21:32",
+      "prompt_changes": [
+        {
+          "prompt_1": "",
+          "this_run": "Work only in this new folder: <folder> (one line above the prompt)"
+        }
+      ],
+      "prompt_changes_note": null,
+      "messages_until_it_started": 1,
+      "messages_total": 1,
+      "thinking": {
+        "working_seconds": 592,
+        "thinking_seconds_estimate": 70,
+        "tool_calls": 41,
+        "output_tokens": 12243,
+        "reasoning_tokens": 695,
+        "messages_sent_to_model": 1,
+        "source": "Familiar logs (thinking time is estimated from log timestamps, so it includes waiting for the model)"
+      },
+      "rounds": [
+        {
+          "started": "2026-12-26 12:11:40",
+          "working_seconds": 592,
+          "thinking_seconds_estimate": 70,
+          "thinking_blocks": 21,
+          "tool_calls": 41,
+          "output_tokens": 12243,
+          "reasoning_tokens": 695,
+          "automatic_continuation": false,
+          "message_start": "[Task from Familiar, for Josh] Work only in this new folder: E:\\familiar-mind\\work\\platformer-astra63 Please build this: # Procedural 3D First-Person Platformer"
+        }
+      ],
+      "runs": true,
+      "run_notes": "Familiar's bot cleared all 6 stages in 5 of 8 runs.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 809,
+        "code_files": 15,
+        "lines_by_type": {
+          "py": 791,
+          "frag": 7,
+          "vert": 11
+        }
+      }
+    },
+    {
+      "name": "SKYBOUND v2",
+      "zip": "1 - Procedural Platformer (Python)/SKYBOUND v2 (Astra 6.3, medium).zip",
+      "prompt_group": "prompt 1 + follow-up",
+      "model": "GPT-6.3 Astra",
+      "model_source": "session log",
+      "reasoning_setting": "medium",
+      "reasoning_source": "medium is the model's default; the log records no setting",
+      "made_with": "Codex",
+      "started": "2026-12-26 13:03:49",
+      "finished": "2026-12-26 13:09:03",
+      "prompt_changes": [
+        {
+          "prompt_1": "",
+          "this_run": "Follow-up from Josh: have a more non-linear path. To take advantage of 3D. Not flat jumps, but instead a sprawling cloud of platforms, in which you need to also gain altitude to actually reach the goal. Take advantage of the full 3 dimensions"
+        }
+      ],
+      "prompt_changes_note": null,
+      "messages_until_it_started": 1,
+      "messages_total": 2,
+      "thinking": {
+        "working_seconds": 262,
+        "thinking_seconds_estimate": 67,
+        "tool_calls": 14,
+        "output_tokens": 8281,
+        "reasoning_tokens": 1225,
+        "messages_sent_to_model": 2,
+        "source": "Familiar logs (thinking time is estimated from log timestamps, so it includes waiting for the model)"
+      },
+      "rounds": [
+        {
+          "started": "2026-12-26 13:03:49",
+          "working_seconds": 216,
+          "thinking_seconds_estimate": 65,
+          "thinking_blocks": 12,
+          "tool_calls": 11,
+          "output_tokens": 7522,
+          "reasoning_tokens": 1202,
+          "automatic_continuation": false,
+          "message_start": "[Message from Familiar (the mind)] Josh has feedback on your game, in their words: \"have a more non-linear path. To take advantage of 3D. Not flat jumps, but in"
+        },
+        {
+          "started": "2026-12-26 13:08:17",
+          "working_seconds": 46,
+          "thinking_seconds_estimate": 2,
+          "thinking_blocks": 1,
+          "tool_calls": 3,
+          "output_tokens": 759,
+          "reasoning_tokens": 23,
+          "automatic_continuation": false,
+          "message_start": "[Message from Familiar (the mind)] Nice work: I ran it, and random-route climbs cleared 6 stages on all 8 seeds I tried. Two HUD bugs to fix before it goes to J"
+        }
+      ],
+      "runs": true,
+      "run_notes": "Familiar's bot cleared 6 stages on 8 of 8 seeds. The second message was a bug-fix round (mirrored radar, overlapping text).",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 993,
+        "code_files": 16,
+        "lines_by_type": {
+          "frag": 7,
+          "vert": 11,
+          "py": 975
+        }
+      }
+    },
+    {
+      "name": "SKYHOP",
+      "zip": "1 - Procedural Platformer (Python)/SKYHOP (Opus 5.5, medium).zip",
+      "prompt_group": "prompt 1",
+      "model": "Claude Opus 5.5",
+      "model_source": "session log",
+      "reasoning_setting": "medium",
+      "reasoning_source": "session log",
+      "made_with": "Claude Code",
+      "started": "2026-12-26 12:11:50",
+      "finished": "2026-12-26 12:29:05",
+      "prompt_changes": [
+        {
+          "prompt_1": "",
+          "this_run": "Work only in this new folder: <folder> (one line above the prompt)"
+        }
+      ],
+      "prompt_changes_note": null,
+      "messages_until_it_started": 1,
+      "messages_total": 1,
+      "thinking": {
+        "working_seconds": 1035,
+        "thinking_seconds_estimate": 294,
+        "tool_calls": 48,
+        "output_tokens": 76130,
+        "messages_sent_to_model": 1,
+        "source": "Familiar logs (thinking time is estimated from log timestamps, so it includes waiting for the model)"
+      },
+      "rounds": [
+        {
+          "started": "2026-12-26 12:11:50",
+          "working_seconds": 1035,
+          "thinking_seconds_estimate": 294,
+          "thinking_blocks": 29,
+          "tool_calls": 48,
+          "output_tokens": 76130,
+          "automatic_continuation": false,
+          "message_start": "[Task from Familiar, for Josh] Work only in this new folder: E:\\familiar-mind\\work\\platformer-opus55 Please build this: # Procedural 3D First-Person Platformer "
+        }
+      ],
+      "runs": true,
+      "run_notes": null,
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 2364,
+        "code_files": 23,
+        "lines_by_type": {
+          "py": 2289,
+          "frag": 42,
+          "vert": 33
+        }
+      }
+    },
+    {
+      "name": "SKYHOP v2",
+      "zip": "1 - Procedural Platformer (Python)/SKYHOP v2 (Opus 5.5, medium).zip",
+      "prompt_group": "prompt 1 + follow-up",
+      "model": "Claude Opus 5.5",
+      "model_source": "session log",
+      "reasoning_setting": "medium",
+      "reasoning_source": "session log",
+      "made_with": "Claude Code",
+      "started": "2026-12-26 13:03:57",
+      "finished": "2026-12-26 13:13:43",
+      "prompt_changes": [
+        {
+          "prompt_1": "",
+          "this_run": "Follow-up from Josh: have a more non-linear path. To take advantage of 3D. Not flat jumps, but instead a sprawling cloud of platforms, in which you need to also gain altitude to actually reach the goal. Take advantage of the full 3 dimensions"
+        }
+      ],
+      "prompt_changes_note": null,
+      "messages_until_it_started": 1,
+      "messages_total": 1,
+      "thinking": {
+        "working_seconds": 586,
+        "thinking_seconds_estimate": 209,
+        "tool_calls": 32,
+        "output_tokens": 52448,
+        "messages_sent_to_model": 1,
+        "source": "Familiar logs (thinking time is estimated from log timestamps, so it includes waiting for the model)"
+      },
+      "rounds": [
+        {
+          "started": "2026-12-26 13:03:57",
+          "working_seconds": 586,
+          "thinking_seconds_estimate": 209,
+          "thinking_blocks": 29,
+          "tool_calls": 32,
+          "output_tokens": 52448,
+          "automatic_continuation": false,
+          "message_start": "[Message from Familiar (the mind)] Josh has feedback on your game, in their words: \"have a more non-linear path. To take advantage of 3D. Not flat jumps, but in"
+        }
+      ],
+      "runs": true,
+      "run_notes": "Its own test covers 200 levels. Familiar's bot cleared level 1 on 8 of 8 seeds but never got past level 5.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 2852,
+        "code_files": 23,
+        "lines_by_type": {
+          "frag": 43,
+          "vert": 33,
+          "py": 2776
+        }
+      }
+    },
+    {
+      "name": "Skybound",
+      "zip": "1 - Procedural Platformer (Python)/Skybound (Opus 5.6, medium).zip",
+      "prompt_group": "prompt 1",
+      "model": "Claude Opus 5.6",
+      "model_source": "session log",
+      "reasoning_setting": "medium",
+      "reasoning_source": "session log",
+      "made_with": "Claude Code",
+      "started": "2026-12-26 12:11:49",
+      "finished": "2026-12-26 13:16:23",
+      "prompt_changes": [
+        {
+          "prompt_1": "",
+          "this_run": "Work only in this new folder: <folder> (one line above the prompt)"
+        }
+      ],
+      "prompt_changes_note": null,
+      "messages_until_it_started": 1,
+      "messages_total": 1,
+      "thinking": {
+        "working_seconds": 3874,
+        "thinking_seconds_estimate": 285,
+        "tool_calls": 45,
+        "output_tokens": 118640,
+        "messages_sent_to_model": 1,
+        "source": "Familiar logs (thinking time is estimated from log timestamps, so it includes waiting for the model)"
+      },
+      "rounds": [
+        {
+          "started": "2026-12-26 12:11:49",
+          "working_seconds": 3874,
+          "thinking_seconds_estimate": 285,
+          "thinking_blocks": 27,
+          "tool_calls": 45,
+          "output_tokens": 118640,
+          "automatic_continuation": false,
+          "message_start": "[Task from Familiar, for Josh] Work only in this new folder: E:\\familiar-mind\\work\\platformer-opus56 Please build this: # Procedural 3D First-Person Platformer "
+        }
+      ],
+      "runs": true,
+      "run_notes": "Its own bot finished 64 of 64 levels with damage off and 24 of 64 with damage on. Not given the follow-up.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 3678,
+        "code_files": 32,
+        "lines_by_type": {
+          "frag": 88,
+          "vert": 58,
+          "py": 3532
+        }
+      }
+    },
+    {
+      "name": "Astra Sky Runner",
+      "zip": "1 - Procedural Platformer (Python)/Astra Sky Runner (Astra 6.3, persistent).zip",
+      "prompt_group": "prompt 1",
+      "model": "GPT-6.3 Astra",
+      "model_source": "session log",
+      "reasoning_setting": "persistent",
+      "reasoning_source": "set on the command line",
+      "made_with": "Codex",
+      "started": "2026-12-26 13:56:19",
+      "finished": "2026-12-26 14:45:02",
+      "prompt_changes": [
+        {
+          "prompt_1": "",
+          "this_run": "Work only in this new folder: <folder> (one line above the prompt)"
+        }
+      ],
+      "prompt_changes_note": "The folder path in that line reached the model slightly garbled; it still used the right folder.",
+      "messages_until_it_started": 1,
+      "messages_total": 1,
+      "thinking": {
+        "working_seconds": 2923,
+        "thinking_seconds_estimate": 865,
+        "tool_calls": 113,
+        "output_tokens": 78636,
+        "reasoning_tokens": 19417,
+        "messages_sent_to_model": 1,
+        "source": "Familiar logs (thinking time is estimated from log timestamps, so it includes waiting for the model)"
+      },
+      "rounds": [
+        {
+          "started": "2026-12-26 13:56:19",
+          "working_seconds": 2923,
+          "thinking_seconds_estimate": 865,
+          "thinking_blocks": 127,
+          "tool_calls": 113,
+          "output_tokens": 78636,
+          "reasoning_tokens": 19417,
+          "automatic_continuation": false,
+          "message_start": "Work only in this new folder: E: amiliar-mind\\work\\platformer-astra63-persistent Please build this: # Procedural 3D First-Person Platformer A challenging 3D fir"
+        }
+      ],
+      "runs": true,
+      "run_notes": "18 of 18 tests pass; its bot finished 96 of 96 courses. Not given the follow-up.",
+      "changed_by_familiar": [
+        "\"Play Astra.cmd\" now sets up Python and the libraries on first run"
+      ],
+      "size": {
+        "code_lines": 3663,
+        "code_files": 35,
+        "lines_by_type": {
+          "vert": 44,
+          "frag": 106,
+          "py": 3513
+        }
+      }
+    },
+    {
+      "name": "GNOMON",
+      "zip": "2 - Unique Puzzle Platformer (Godot)/GNOMON (Opus 5.5, medium to high).zip",
+      "prompt_group": "prompt 2",
+      "model": "Claude Opus 5.5",
+      "model_source": "session log",
+      "reasoning_setting": "medium, then high about 25 min in",
+      "reasoning_source": "session log",
+      "made_with": "Claude Code",
+      "started": "2026-09-22 20:48:55",
+      "finished": "2026-09-25 18:16:04",
+      "prompt_changes": [],
+      "prompt_changes_note": null,
+      "messages_until_it_started": null,
+      "messages_total": 21,
+      "thinking": {
+        "working_seconds": 36933,
+        "thinking_seconds_estimate": 14305,
+        "tool_calls": 1139,
+        "output_tokens": 1906041,
+        "messages_sent_to_model": 21,
+        "source": "Familiar logs (thinking time is estimated from log timestamps, so it includes waiting for the model)"
+      },
+      "rounds": [
+        {
+          "started": "2026-09-22 20:48:55",
+          "working_seconds": 3905,
+          "thinking_seconds_estimate": 1754,
+          "thinking_blocks": 120,
+          "tool_calls": 127,
+          "output_tokens": 315306,
+          "automatic_continuation": false,
+          "message_start": "<pasted_content id=\"816f\"> System Role & Execution Environment You are an autonomous AI game developer. Your objective is to design, develop, and rigorously pla"
+        },
+        {
+          "started": "2026-09-22 22:06:43",
+          "working_seconds": 4520,
+          "thinking_seconds_estimate": 1611,
+          "thinking_blocks": 279,
+          "tool_calls": 323,
+          "output_tokens": 168697,
+          "automatic_continuation": false,
+          "message_start": "My bad, the permission request must have timed out. I was afk. Go ahead and send it again and I'll approve it."
+        },
+        {
+          "started": "2026-09-23 00:01:46",
+          "working_seconds": 6,
+          "thinking_seconds_estimate": 4,
+          "thinking_blocks": 1,
+          "tool_calls": 0,
+          "output_tokens": 383,
+          "automatic_continuation": false,
+          "message_start": "<pasted_content id=\"816f\"> PS C:\\Users\\<user>\\Desktop\\Nerd Thingz\\godot\\opus_5.5\\platformer> \"/c/Users/<user>/AppData/Local/Programs/Godot/4.7.2/godot.exe\" --path"
+        },
+        {
+          "started": "2026-09-23 00:09:35",
+          "working_seconds": 318,
+          "thinking_seconds_estimate": 119,
+          "thinking_blocks": 11,
+          "tool_calls": 14,
+          "output_tokens": 25222,
+          "automatic_continuation": false,
+          "message_start": "yes, add that play.bat. This is a projeect I want to move forward. Please add notes to this project about the mechanics, how they work. The current set up level"
+        },
+        {
+          "started": "2026-09-23 00:15:36",
+          "working_seconds": 219,
+          "thinking_seconds_estimate": 39,
+          "thinking_blocks": 9,
+          "tool_calls": 23,
+          "output_tokens": 5335,
+          "automatic_continuation": false,
+          "message_start": "Familiarize yourself with this project"
+        },
+        {
+          "started": "2026-09-23 00:22:04",
+          "working_seconds": 4456,
+          "thinking_seconds_estimate": 4212,
+          "thinking_blocks": 14,
+          "tool_calls": 17,
+          "output_tokens": 414357,
+          "automatic_continuation": false,
+          "message_start": "This repo has interesting mechanics. However, the current levels really are just a tutorial that teaches you the mechanics and how mechanics interact. Please co"
+        },
+        {
+          "started": "2026-09-23 09:35:26",
+          "working_seconds": 3752,
+          "thinking_seconds_estimate": 1544,
+          "thinking_blocks": 78,
+          "tool_calls": 124,
+          "output_tokens": 201869,
+          "automatic_continuation": false,
+          "message_start": "Please implement N1 level, the first of the Noon levels. You can find the description in the docs/ directory. Please carefully, and craftfully, implement N1. Be"
+        },
+        {
+          "started": "2026-09-23 18:46:57",
+          "working_seconds": 3581,
+          "thinking_seconds_estimate": 2232,
+          "thinking_blocks": 90,
+          "tool_calls": 77,
+          "output_tokens": 311929,
+          "automatic_continuation": false,
+          "message_start": "Alright, that was interesting but super easy to figure out. Please implement the rest of the new levels, giving them a more difficult spin. It should be genuine"
+        },
+        {
+          "started": "2026-09-23 22:32:42",
+          "working_seconds": 17,
+          "thinking_seconds_estimate": 14,
+          "thinking_blocks": 1,
+          "tool_calls": 0,
+          "output_tokens": 484,
+          "automatic_continuation": false,
+          "message_start": "how do I reach those levels?"
+        },
+        {
+          "started": "2026-09-23 22:41:02",
+          "working_seconds": 8,
+          "thinking_seconds_estimate": 4,
+          "thinking_blocks": 1,
+          "tool_calls": 0,
+          "output_tokens": 465,
+          "automatic_continuation": false,
+          "message_start": "gimme a hint on this one plz"
+        },
+        {
+          "started": "2026-09-23 22:57:30",
+          "working_seconds": 12,
+          "thinking_seconds_estimate": 7,
+          "thinking_blocks": 1,
+          "tool_calls": 0,
+          "output_tokens": 817,
+          "automatic_continuation": false,
+          "message_start": "Gimme a hint on this one. I got to the top, but its a little unclear where the exit is. Its hard to work backwards from the exit if you don't know where it is"
+        },
+        {
+          "started": "2026-09-25 12:49:51",
+          "working_seconds": 7272,
+          "thinking_seconds_estimate": 1724,
+          "thinking_blocks": 145,
+          "tool_calls": 157,
+          "output_tokens": 304654,
+          "automatic_continuation": false,
+          "message_start": "On my computer, I have a half-done 3d model at <folder> Using my PC, I'd like you to finish this as a high q"
+        },
+        {
+          "started": "2026-09-25 14:56:13",
+          "working_seconds": 2556,
+          "thinking_seconds_estimate": 312,
+          "thinking_blocks": 57,
+          "tool_calls": 58,
+          "output_tokens": 51045,
+          "automatic_continuation": false,
+          "message_start": "continue"
+        },
+        {
+          "started": "2026-09-25 15:48:51",
+          "working_seconds": 128,
+          "thinking_seconds_estimate": 26,
+          "thinking_blocks": 7,
+          "tool_calls": 13,
+          "output_tokens": 2411,
+          "automatic_continuation": false,
+          "message_start": "lets wait on the high-quality RTX render for once I sign off on the model itself. For the rest of this run, I want you to use blender directly on my desktop, no"
+        },
+        {
+          "started": "2026-09-25 15:51:18",
+          "working_seconds": 2339,
+          "thinking_seconds_estimate": 242,
+          "thinking_blocks": 43,
+          "tool_calls": 38,
+          "output_tokens": 29489,
+          "automatic_continuation": false,
+          "message_start": "Closed it"
+        },
+        {
+          "started": "2026-09-25 16:31:58",
+          "working_seconds": 344,
+          "thinking_seconds_estimate": 27,
+          "thinking_blocks": 7,
+          "tool_calls": 11,
+          "output_tokens": 3450,
+          "automatic_continuation": false,
+          "message_start": "Are you running those renders onmy machine? This is a much much more powerful machine then what your cloud environment gives you, and more ram propbably!"
+        },
+        {
+          "started": "2026-09-25 16:38:26",
+          "working_seconds": 367,
+          "thinking_seconds_estimate": 125,
+          "thinking_blocks": 31,
+          "tool_calls": 41,
+          "output_tokens": 15017,
+          "automatic_continuation": false,
+          "message_start": "Apologies. Though, why not jjust request full control? I'll give it to you"
+        },
+        {
+          "started": "2026-09-25 16:56:32",
+          "working_seconds": 455,
+          "thinking_seconds_estimate": 78,
+          "thinking_blocks": 17,
+          "tool_calls": 27,
+          "output_tokens": 12070,
+          "automatic_continuation": false,
+          "message_start": "Yes, that is acceptable."
+        },
+        {
+          "started": "2026-09-25 17:13:14",
+          "working_seconds": 13,
+          "thinking_seconds_estimate": 13,
+          "thinking_blocks": 2,
+          "tool_calls": 1,
+          "output_tokens": 845,
+          "automatic_continuation": false,
+          "message_start": "what on earth are you running that will take 35 minutes on an iy and 3070? what is the render?"
+        },
+        {
+          "started": "2026-09-25 17:13:34",
+          "working_seconds": 1441,
+          "thinking_seconds_estimate": 135,
+          "thinking_blocks": 35,
+          "tool_calls": 47,
+          "output_tokens": 24865,
+          "automatic_continuation": false,
+          "message_start": "I did notice that the laptop was in silent power saving mode. I have turned it onto the highest performance mode. It should be faster now"
+        },
+        {
+          "started": "2026-09-25 17:55:40",
+          "working_seconds": 1224,
+          "thinking_seconds_estimate": 83,
+          "thinking_blocks": 15,
+          "tool_calls": 41,
+          "output_tokens": 17331,
+          "automatic_continuation": false,
+          "message_start": "Approved"
+        }
+      ],
+      "runs": null,
+      "run_notes": "Includes the later sessions that extended the game and made a character model.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 8777,
+        "code_files": 47,
+        "lines_by_type": {
+          "gd": 7999,
+          "gdshader": 219,
+          "py": 559
+        }
+      }
+    },
+    {
+      "name": "Please Leave a Gap",
+      "zip": "2 - Unique Puzzle Platformer (Godot)/Please Leave a Gap (Astra 6.0, high to xhigh).zip",
+      "prompt_group": "prompt 2",
+      "model": "GPT-6 Astra",
+      "model_source": "session log",
+      "reasoning_setting": "high, then xhigh",
+      "reasoning_source": "session log",
+      "made_with": "Codex",
+      "started": "2026-09-22 19:40:33",
+      "finished": "2026-09-23 23:02:04",
+      "prompt_changes": [],
+      "prompt_changes_note": null,
+      "messages_until_it_started": null,
+      "messages_total": 4,
+      "thinking": {
+        "working_seconds": 6646,
+        "thinking_seconds_estimate": 2516,
+        "tool_calls": 170,
+        "output_tokens": 166835,
+        "reasoning_tokens": 59065,
+        "messages_sent_to_model": 4,
+        "source": "Familiar logs (thinking time is estimated from log timestamps, so it includes waiting for the model)"
+      },
+      "rounds": [
+        {
+          "started": "2026-09-22 19:40:33",
+          "working_seconds": 2396,
+          "thinking_seconds_estimate": 684,
+          "thinking_blocks": 58,
+          "tool_calls": 63,
+          "output_tokens": 61949,
+          "reasoning_tokens": 16864,
+          "automatic_continuation": false,
+          "message_start": "System Role & Execution Environment You are an autonomous AI game developer. Your objective is to design, develop, and rigorously playtest a complete 3D platfor"
+        },
+        {
+          "started": "2026-09-23 00:11:29",
+          "working_seconds": 348,
+          "thinking_seconds_estimate": 299,
+          "thinking_blocks": 19,
+          "tool_calls": 0,
+          "output_tokens": 11266,
+          "reasoning_tokens": 9682,
+          "automatic_continuation": false,
+          "message_start": "That is an interesting mechanic. However, every single level is basically the exact same. Like, geniunely no variety. you draw slightly different but there is n"
+        },
+        {
+          "started": "2026-09-23 00:18:14",
+          "working_seconds": 3873,
+          "thinking_seconds_estimate": 1508,
+          "thinking_blocks": 110,
+          "tool_calls": 107,
+          "output_tokens": 93114,
+          "reasoning_tokens": 32116,
+          "automatic_continuation": false,
+          "message_start": "Interesting. Okay, please go ahead and implement these thoughtfully."
+        },
+        {
+          "started": "2026-09-23 23:01:35",
+          "working_seconds": 29,
+          "thinking_seconds_estimate": 25,
+          "thinking_blocks": 1,
+          "tool_calls": 0,
+          "output_tokens": 506,
+          "reasoning_tokens": 403,
+          "automatic_continuation": false,
+          "message_start": "which of the 5 levels is the funnest in your opinion?"
+        }
+      ],
+      "runs": null,
+      "run_notes": "Its Sept 22 game was extended after two more messages from Josh.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 1942,
+        "code_files": 13,
+        "lines_by_type": {
+          "gd": 1942
+        }
+      }
+    },
+    {
+      "name": "Dear Odile",
+      "zip": "2 - Unique Puzzle Platformer (Godot)/Dear Odile (Opus 5.6, medium to high).zip",
+      "prompt_group": "prompt 2",
+      "model": "Claude Opus 5.6",
+      "model_source": "session log",
+      "reasoning_setting": "medium, then high about 29 min in",
+      "reasoning_source": "session log",
+      "made_with": "Claude Code (desktop app)",
+      "started": "2026-12-26 12:23:15",
+      "finished": "2026-12-26 14:32:09",
+      "prompt_changes": [],
+      "prompt_changes_note": null,
+      "messages_until_it_started": 1,
+      "messages_total": 1,
+      "thinking": {
+        "working_seconds": 7734,
+        "thinking_seconds_estimate": 2498,
+        "tool_calls": 673,
+        "output_tokens": 436270,
+        "messages_sent_to_model": 1,
+        "source": "Familiar logs (thinking time is estimated from log timestamps, so it includes waiting for the model)"
+      },
+      "rounds": [
+        {
+          "started": "2026-12-26 12:23:15",
+          "working_seconds": 3477,
+          "thinking_seconds_estimate": 616,
+          "thinking_blocks": 66,
+          "tool_calls": 115,
+          "output_tokens": 175114,
+          "automatic_continuation": false,
+          "message_start": "<pasted_content id=\"1af4\"> System Role & Execution Environment You are an autonomous AI game developer. Your objective is to design, develop, and rigorously pla"
+        },
+        {
+          "started": "2026-12-26 13:21:58",
+          "working_seconds": 1416,
+          "thinking_seconds_estimate": 652,
+          "thinking_blocks": 112,
+          "tool_calls": 223,
+          "output_tokens": 106312,
+          "automatic_continuation": true,
+          "message_start": "This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation. <system-"
+        },
+        {
+          "started": "2026-12-26 13:42:03",
+          "working_seconds": 1454,
+          "thinking_seconds_estimate": 716,
+          "thinking_blocks": 96,
+          "tool_calls": 188,
+          "output_tokens": 87661,
+          "automatic_continuation": true,
+          "message_start": "This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation. <system-"
+        },
+        {
+          "started": "2026-12-26 14:03:51",
+          "working_seconds": 1697,
+          "thinking_seconds_estimate": 514,
+          "thinking_blocks": 83,
+          "tool_calls": 147,
+          "output_tokens": 67183,
+          "automatic_continuation": true,
+          "message_start": "This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation. <system-"
+        }
+      ],
+      "runs": true,
+      "run_notes": "Opus played the whole game by keyboard: 22:30 on the game clock, 27 deaths. The last fixes came after that. About 15 min of the run was waiting for permission clicks.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 3043,
+        "code_files": 30,
+        "lines_by_type": {
+          "gdshader": 147,
+          "gd": 2634,
+          "py": 262
+        }
+      }
+    },
+    {
+      "name": "The Hem of the Sea",
+      "zip": null,
+      "prompt_group": "prompt 2",
+      "model": "GPT-6.3 Astra",
+      "model_source": "session log",
+      "reasoning_setting": "medium",
+      "reasoning_source": "medium is the model's default; the log records no setting",
+      "made_with": "Codex",
+      "started": "2026-12-26 13:01:23",
+      "finished": null,
+      "prompt_changes": [
+        {
+          "prompt_2": "",
+          "this_run": "Two lines above it: work only in this folder, don't open the other models' games, and stop before the mouse and keyboard playtest"
+        }
+      ],
+      "prompt_changes_note": null,
+      "messages_until_it_started": null,
+      "messages_total": null,
+      "thinking": null,
+      "rounds": null,
+      "runs": null,
+      "run_notes": "Still being playtested when this file was written; numbers to follow.",
+      "changed_by_familiar": [],
+      "size": null
+    }
+  ]
+}

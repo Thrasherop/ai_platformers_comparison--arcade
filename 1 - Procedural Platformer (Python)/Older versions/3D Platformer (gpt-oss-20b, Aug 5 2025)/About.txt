@@ -1,0 +1,8 @@
+3D Platformer (gpt-oss-20b, Aug 5 2025)
+
+OpenAI gpt-oss-20b, Aug 5, 2025, Utah time.
+1 and 2 come from one chat in the Ollama app (4:07 PM to 7:54 PM), saved as git commits at 5:14 PM and 9:34 PM. 1 crashes at start, 2 starts.
+3 is a fresh start in LM Studio with reasoning effort high (9:29 PM to 10:32 PM). It starts.
+Tested with current library versions.
+
+To play a version: open its folder and run Play.cmd (added by Familiar, like the requirements.txt next to this file; needs Python on Windows).

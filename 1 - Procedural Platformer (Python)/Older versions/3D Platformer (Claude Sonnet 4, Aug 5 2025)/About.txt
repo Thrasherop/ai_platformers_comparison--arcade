@@ -1,0 +1,6 @@
+3D Platformer (Claude Sonnet 4, Aug 5 2025)
+
+From the claude.ai chat "Procedural 3D First-Person Platformer", Aug 5, 2025, 10:34 to 10:46 PM Utah time. Same prompt as the Dec 2026 runs. The folder it was kept in is named claude_sonnet_4, and the code matches the chat.
+Both versions start.
+
+To play a version: open its folder and run Play.cmd (added by Familiar, like the requirements.txt next to this file; needs Python on Windows).

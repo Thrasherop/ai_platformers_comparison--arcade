@@ -1,0 +1,89 @@
+PROMPT 1: PROCEDURAL 3D FIRST-PERSON PLATFORMER (Python + OpenGL)
+Run Dec 26, 2026. Each model got this same prompt once, at medium effort unless noted.
+Above it was one extra line naming the folder to work in.
+- SKYBOUND: Astra 6.3
+- SKYHOP: Opus 5.5
+- Skybound (its own pick, not related to SKYBOUND above): Opus 5.6 (not given the follow-up below)
+- Astra Sky Runner: Astra 6.3 at persistent effort, about 49 min (not given the follow-up below)
+
+OLDER RUNS (in "Older versions", Utah time)
+Each zip's About.txt says where it came from. "Starts" means it opened in a quick test, not that it was played.
+- May 22, 2025, 2:44 PM: Claude in Cursor (which model isn't recorded), unfinished, can't run. Same longer prompt as the next one. Its README is where prompt 1's text came from.
+- May 22, 2025, 3:26 PM: Claude, an earlier and longer version of this prompt. The app doesn't show which model.
+- Jun 2, 2025, 2:40 PM: Claude 4 in Cursor (going by its folder name). Same longer prompt as May 22. Starts.
+- Jul 23, 2025, 8:44 PM: ChatGPT (it worked in its own environment and made a zip), nearly the same prompt. Three versions, all start.
+- Aug 5, 2025, 4:07 PM: gpt-oss-20b in Ollama, same prompt without its last line. Started after 5 messages.
+- Aug 5, 2025, 8:22 PM: o4-mini in Copilot, same prompt without its last line. Never started.
+- Aug 5, 2025, 9:29 PM: gpt-oss-20b in LM Studio, reasoning high, same prompt. Started after 5 messages.
+- Aug 5, 2025, 10:34 PM: Claude Sonnet 4, same prompt. Starts.
+- Aug 5, 2025, 10:34 PM: ChatGPT o3 (going by the folder it was run from), same prompt. Crashes at start; after its one fix it starts but the screen is almost all black.
+- Aug 7, 2025, 2:01 PM: GPT-5 in Cursor, same prompt. Needs a two-line fix on Python 3.11 or newer (a fixed copy is included), then starts.
+
+============================================================
+
+Please build this: # Procedural 3D First-Person Platformer
+A challenging 3D first-person platformer with procedurally generated levels built with Python and OpenGL.
+## Features
+- First-person 3D movement with jumping and double-jumping
+- Procedurally generated levels with increasing difficulty
+- Multiple enemy types with unique behaviors
+- Environmental hazards and traps
+- Score and progression system
+- Multiple biomes with unique visual themes
+- Linear level progression ensuring a clear path from start to exit
+## Installation
+1. Ensure Python 3.10 or higher is installed
+2. Create and activate a virtual environment:
+```
+python -m venv venv
+.\venv\Scripts\Activate.ps1 # Windows PowerShell
+```
+3. Install dependencies:
+```
+pip install -r requirements.txt
+```
+## How to Play
+Run the game:
+```
+python main.py
+```
+### Controls
+- **WASD**: Move forward/backward/left/right
+- **Space**: Jump (press twice for double jump)
+- **Mouse**: Look around
+- **Left Click**: Attack/Interact
+- **ESC**: Pause menu
+- **R**: Restart level (when dead)
+### Gameplay
+- Navigate through procedurally generated levels
+- Avoid or defeat enemies
+- Collect points and reach the exit
+- Each level increases in difficulty
+- You have 3 lives - use them wisely!
+## Project Structure
+- `main.py` - Entry point and main game loop
+- `engine/` - Core game engine components
+- `renderer.py` - OpenGL rendering system
+- `camera.py` - First-person camera controller
+- `input_handler.py` - Keyboard and mouse input
+- `game/` - Game logic and mechanics
+- `player.py` - Player controller and physics
+- `level_generator.py` - Procedural level generation
+- `enemies.py` - Enemy AI and behaviors
+- `platforms.py` - Platform types and behaviors
+- `game_state.py` - Game state management
+- `ui/` - User interface components
+- `hud.py` - In-game HUD
+- `menu.py` - Main and pause menus
+- `assets/` - Game assets
+- `shaders/` - GLSL shader files
+- `textures/` - Texture images
+I don't want a skeleton, I want an actually playable mvp. No fancy graphics needed
+
+============================================================
+
+FOLLOW-UP PROMPT, Dec 26, 2026 (made the v2 games: SKYBOUND v2 and SKYHOP v2)
+
+"have a more non-linear path. To take advantage of 3D. Not flat jumps, but instead a sprawling cloud of platforms, in which you need to also gain altitude to actually reach the goal. Take advantage of the full 3 dimensions"
+
+Around it I told them to work in the same folder, that this replaces "linear level progression", that every level must still be finishable, and to update the tests and README. SKYBOUND v2 also got one bug-fix round (radar, lives text).

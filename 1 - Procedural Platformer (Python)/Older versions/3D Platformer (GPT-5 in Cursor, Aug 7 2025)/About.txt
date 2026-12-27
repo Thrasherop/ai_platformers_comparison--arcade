@@ -1,0 +1,6 @@
+3D Platformer (GPT-5 in Cursor, Aug 7 2025)
+
+Aug 7, 2025, 2:37 to 2:52 PM Utah time, from the folder "platformer_gpt5_cursor".
+1 is untouched, but Python 3.11 or newer refuses to start it. 2 is the same game with two lines changed by Familiar (position and velocity in player.py) so it starts.
+
+To play a version: open its folder and run Play.cmd (added by Familiar, like the requirements.txt next to this file; needs Python on Windows).
