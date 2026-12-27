@@ -1,0 +1,9 @@
+{
+  "id": "gpt-5-2025-08-07-14-01",
+  "title": "3D Platformer",
+  "game": "2 - starts on current Python",
+  "delivery": "download",
+  "note": "Playable after the first prompt. Needs a small fix to start on newer versions of Python.",
+  "tagline": "A procedural first-person platformer.",
+  "engine": "python"
+}

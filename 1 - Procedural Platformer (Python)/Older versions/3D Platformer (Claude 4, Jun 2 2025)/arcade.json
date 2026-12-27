@@ -1,0 +1,11 @@
+{
+  "id": "claude-4-2025-06-02-14-39",
+  "title": "3D Platformer",
+  "game": "game",
+  "delivery": "download",
+  "cover": "cover.webp",
+  "note": "Starts, but only the health bar and some boxes showed in a quick test.",
+  "web_note": "In a quick browser test it behaves the same way, so it has no Play button.",
+  "tagline": "A procedural first-person platformer.",
+  "engine": "python"
+}

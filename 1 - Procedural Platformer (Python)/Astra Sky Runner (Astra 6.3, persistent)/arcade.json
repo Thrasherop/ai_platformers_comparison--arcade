@@ -1,0 +1,20 @@
+{
+  "id": "astra-sky-runner",
+  "title": "Astra Sky Runner",
+  "tagline": "A blaster, a double jump and gardens in the sky.",
+  "delivery": "web",
+  "engine": "python",
+  "controls": ["keyboard", "mouse"],
+  "phone": false,
+  "weight": "heavy",
+  "cover": "cover.webp",
+  "colors": ["#1b4c66", "#33c9ff"],
+  "keys": [
+    ["W A S D", "move"],
+    ["Mouse", "look"],
+    ["Space", "jump"],
+    ["Left mouse", "attack or fire"],
+    ["Esc", "pause"]
+  ],
+  "note": "Its own bot finished 96 of 96 courses."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "skyhop",
+  "title": "SKYHOP",
+  "tagline": "Hop through endless generated levels.",
+  "game": "SKYHOP (Opus 5.5)",
+  "delivery": "web",
+  "engine": "python",
+  "controls": ["keyboard", "mouse"],
+  "phone": false,
+  "weight": "heavy",
+  "cover": "cover.webp",
+  "colors": ["#274a1e", "#9be36b"],
+  "keys": [
+    ["W A S D", "move"],
+    ["Mouse", "look"],
+    ["Space", "jump"],
+    ["Left mouse", "attack or fire"],
+    ["Esc", "pause"]
+  ],
+  "note": "One prompt, no changes since."
+}

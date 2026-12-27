@@ -1,0 +1,9 @@
+{
+  "id": "gpt-oss-20b-2025-08-05-16-07",
+  "title": "3D Platformer",
+  "entry": "procedural-platformer-gptoss20b (Ollama)",
+  "delivery": "download",
+  "note": "Made with a model running on a home PC. It took five messages before it started.",
+  "tagline": "A procedural first-person platformer.",
+  "engine": "python"
+}

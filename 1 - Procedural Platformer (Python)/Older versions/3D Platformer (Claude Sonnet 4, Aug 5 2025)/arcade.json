@@ -1,0 +1,20 @@
+{
+  "id": "platformer-sonnet-4",
+  "title": "3D Platformer (Sonnet 4)",
+  "tagline": "A procedural first-person platformer.",
+  "game": "2 - after 3 rounds of fixes",
+  "delivery": "web",
+  "engine": "python",
+  "controls": ["keyboard", "mouse"],
+  "phone": false,
+  "weight": "heavy",
+  "cover": "cover.webp",
+  "colors": ["#5b2f22", "#ff9e6b"],
+  "keys": [
+    ["W A S D", "move"],
+    ["Mouse", "look"],
+    ["Space", "jump"],
+    ["Esc", "pause"]
+  ],
+  "note": "One file. Started on the first reply; three more messages fixed the movement."
+}
