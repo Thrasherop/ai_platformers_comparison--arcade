@@ -666,7 +666,7 @@
           "output_tokens": 12243,
           "reasoning_tokens": 695,
           "automatic_continuation": false,
-          "message_start": "[Task from Familiar, for Josh] Work only in this new folder: E:\\familiar-mind\\work\\platformer-astra63 Please build this: # Procedural 3D First-Person Platformer"
+          "message_start": "Please build this: # Procedural 3D First-Person Platformer"
         }
       ],
       "runs": true,
@@ -785,7 +785,7 @@
           "tool_calls": 48,
           "output_tokens": 76130,
           "automatic_continuation": false,
-          "message_start": "[Task from Familiar, for Josh] Work only in this new folder: E:\\familiar-mind\\work\\platformer-opus55 Please build this: # Procedural 3D First-Person Platformer "
+          "message_start": "Please build this: # Procedural 3D First-Person Platformer "
         }
       ],
       "runs": true,
@@ -891,7 +891,7 @@
           "tool_calls": 45,
           "output_tokens": 118640,
           "automatic_continuation": false,
-          "message_start": "[Task from Familiar, for Josh] Work only in this new folder: E:\\familiar-mind\\work\\platformer-opus56 Please build this: # Procedural 3D First-Person Platformer "
+          "message_start": "Please build this: # Procedural 3D First-Person Platformer "
         }
       ],
       "runs": true,
@@ -946,7 +946,7 @@
           "output_tokens": 78636,
           "reasoning_tokens": 19417,
           "automatic_continuation": false,
-          "message_start": "Work only in this new folder: E: amiliar-mind\\work\\platformer-astra63-persistent Please build this: # Procedural 3D First-Person Platformer A challenging 3D fir"
+          "message_start": "Please build this: # Procedural 3D First-Person Platformer A challenging 3D fir"
         }
       ],
       "runs": true,
