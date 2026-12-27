@@ -34,7 +34,8 @@ NOTES_FILE = ROOT / "notes.json"
 METADATA_FILE = ROOT / "metadata.json"
 OLDER = "Older versions"
 GODOT = ROOT / ".godot-engine" / "godot.exe"  # replace this file to use a newer Godot
-SKIP = {"venv", ".venv", "site-packages", "__pycache__", "node_modules", ".git", ".godot"}
+SKIP = {"venv", ".venv", "site-packages", "__pycache__", "node_modules", ".git", ".godot",
+        "tools", "docs", "build", "releases"}  # the last four are for the arcade, not games
 NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 BIN = "Scripts/python.exe" if os.name == "nt" else "bin/python"
 
