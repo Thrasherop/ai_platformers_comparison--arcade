@@ -32,6 +32,4 @@ A new prompt is a new folder with a `prompt.txt`, and one entry in `group.json`.
 
 ## Releasing
 
-**Not switched on yet:** the workflow is in `docs/release-workflow.yml`. Copy it to `.github/workflows/release.yml` to use it.
-
 Raise `version` in `group.json`, merge, then push the tag `v` + that version. GitHub builds and publishes the release, and the arcade opens a pull request to use it. Published versions never change, so going back means listing the older one. Builds never go into git.
