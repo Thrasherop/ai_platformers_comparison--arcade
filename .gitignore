@@ -9,6 +9,10 @@ __pycache__/
 .godot-engine/
 build/
 
+# Made by tools/build.mjs
+releases/
+.cache/
+
 # The games are here unzipped
 *.zip
 

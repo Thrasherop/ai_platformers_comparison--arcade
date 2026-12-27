@@ -1,0 +1,20 @@
+{
+  "id": "skybound-v2",
+  "title": "SKYBOUND v2",
+  "tagline": "Pick a route up a sprawling cloud of platforms.",
+  "delivery": "web",
+  "engine": "python",
+  "controls": ["keyboard", "mouse"],
+  "phone": false,
+  "weight": "heavy",
+  "cover": "cover.webp",
+  "colors": ["#0d3b45", "#ffd63b"],
+  "keys": [
+    ["W A S D", "move"],
+    ["Mouse", "look"],
+    ["Space", "jump"],
+    ["Left mouse", "attack or fire"],
+    ["Esc", "pause"]
+  ],
+  "note": "Follow-up: make it a climbing cloud of platforms, not a flat line. A test bot cleared 6 stages in 8 of 8 runs."
+}

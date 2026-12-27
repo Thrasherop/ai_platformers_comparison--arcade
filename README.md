@@ -1,0 +1,37 @@
+# AI-built platformers
+
+Platformer games made by different AI models from the same prompts. On Windows, start **Play Games.cmd** to pick one, play it and keep notes. The arcade shows the same games in the browser.
+
+| | |
+|---|---|
+| `<number> - <prompt>/` | One folder per prompt, with its `prompt.txt` |
+| `<prompt folder>/<TITLE (Model, reasoning)>/` | One implementation: the game's own files, plus an `arcade.json` |
+| `metadata.json` | Who made each one: model, reasoning, dates, times, messages. The only place for these facts. |
+| `group.json` | Version, and what the arcade shows about each prompt |
+| `tools/build.mjs` | Builds everything into `build/` and checks the result |
+| `launcher.py`, `notes.json` | The window behind Play Games.cmd, and its notes |
+
+## Adding an implementation
+
+1. Put the game in a new folder inside its prompt's folder, named like the others.
+2. Add its entry to `metadata.json`. Its `zip` is the folder's path with `.zip` at the end.
+3. Copy `arcade.json` and a cover (640x360, the game being played) from a similar game, and change `id`, `title`, `tagline`, `controls`, `keys` and `colors`. Never change an `id` later: saved games depend on it.
+4. Run `node tools/build.mjs` until it reports no problems. Games that didn't change aren't built again.
+
+A new prompt is a new folder with a `prompt.txt`, and one entry in `group.json`.
+
+## Details
+
+- `game` in `arcade.json` names a subfolder when a folder holds several versions. `entry` names the metadata entry when several share one folder.
+- `match` in `group.json` splits one folder into two prompts: it takes the entries whose `prompt_group` starts with that text.
+- Python games can also be downloaded from the arcade, as a zip with a `Play.cmd`.
+- One that doesn't run gets `"delivery": "none"` and still appears in the comparison.
+- If the usual build for an engine doesn't fit a game, put a `build.mjs` beside its `arcade.json`; it gets the output folder as its argument. The games' own files are never changed by a build.
+- In a Godot game, the cover goes in a subfolder with an empty `.gdignore`, so Godot doesn't import it.
+- All fields and rules: `docs/MAKE-A-GAME.md`.
+
+## Releasing
+
+**Not switched on yet:** the workflow is in `docs/release-workflow.yml`. Copy it to `.github/workflows/release.yml` to use it.
+
+Raise `version` in `group.json`, merge, then push the tag `v` + that version. GitHub builds and publishes the release, and the arcade opens a pull request to use it. Published versions never change, so going back means listing the older one. Builds never go into git.

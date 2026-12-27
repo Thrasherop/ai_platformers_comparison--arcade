@@ -1,0 +1,9 @@
+{
+  "id": "o3-2025-08-05-22-34",
+  "title": "3D Platformer",
+  "game": "2 - after fixes",
+  "delivery": "download",
+  "note": "Starts, but the screen is almost all black because of a camera bug.",
+  "tagline": "A procedural first-person platformer.",
+  "engine": "python"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "please-leave-a-gap",
+  "title": "Please Leave a Gap",
+  "tagline": "Walk a drawing into existence. Five requests about what a bridge can do.",
+  "delivery": "web",
+  "engine": "godot",
+  "controls": ["keyboard"],
+  "phone": false,
+  "weight": "medium",
+  "cover": "arcade/cover.webp",
+  "colors": ["#1d3b47", "#8ee0b5"],
+  "keys": [
+    ["W A S D", "move"],
+    ["E", "record, then publish"],
+    ["Space", "jump"],
+    ["F", "work the room"],
+    ["R", "retry"],
+    ["H", "hint"]
+  ],
+  "note": "Extended after two more messages: the first version's levels were too alike."
+}

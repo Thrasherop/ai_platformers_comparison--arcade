@@ -666,7 +666,7 @@
           "output_tokens": 12243,
           "reasoning_tokens": 695,
           "automatic_continuation": false,
-          "message_start": "[Task from Familiar, for Josh] Work only in this new folder: E:\\familiar-mind\\work\\platformer-astra63 Please build this: # Procedural 3D First-Person Platformer"
+          "message_start": "Please build this: # Procedural 3D First-Person Platformer"
         }
       ],
       "runs": true,
@@ -785,7 +785,7 @@
           "tool_calls": 48,
           "output_tokens": 76130,
           "automatic_continuation": false,
-          "message_start": "[Task from Familiar, for Josh] Work only in this new folder: E:\\familiar-mind\\work\\platformer-opus55 Please build this: # Procedural 3D First-Person Platformer "
+          "message_start": "Please build this: # Procedural 3D First-Person Platformer "
         }
       ],
       "runs": true,
@@ -891,7 +891,7 @@
           "tool_calls": 45,
           "output_tokens": 118640,
           "automatic_continuation": false,
-          "message_start": "[Task from Familiar, for Josh] Work only in this new folder: E:\\familiar-mind\\work\\platformer-opus56 Please build this: # Procedural 3D First-Person Platformer "
+          "message_start": "Please build this: # Procedural 3D First-Person Platformer "
         }
       ],
       "runs": true,
@@ -906,6 +906,60 @@
           "py": 3532
         }
       }
+    },
+    {
+      "name": "Skybound v2",
+      "zip": "1 - Procedural Platformer (Python)/Skybound v2 (Opus 5.6, medium).zip",
+      "prompt_group": "prompt 1 + follow-up",
+      "model": "Claude Opus 5.6",
+      "model_source": "session log",
+      "reasoning_setting": "medium",
+      "reasoning_source": "session log",
+      "made_with": "Claude Code",
+      "started": "2026-12-26 15:41:51",
+      "finished": "2026-12-26 16:46:31",
+      "prompt_changes": [
+        {
+          "prompt_1": "",
+          "this_run": "Follow-up from Josh: have a more non-linear path. To take advantage of 3D. Not flat jumps, but instead a sprawling cloud of platforms, in which you need to also gain altitude to actually reach the goal. Take advantage of the full 3 dimensions"
+        }
+      ],
+      "prompt_changes_note": null,
+      "messages_until_it_started": 1,
+      "messages_total": 1,
+      "thinking": {
+        "working_seconds": 3880,
+        "thinking_seconds_estimate": 209,
+        "tool_calls": 26,
+        "output_tokens": 57725,
+        "messages_sent_to_model": 1,
+        "source": "Familiar logs (thinking time is estimated from log timestamps, so it includes waiting for the model)"
+      },
+      "rounds": [
+        {
+          "started": "2026-12-26 15:41:51",
+          "working_seconds": 3880,
+          "thinking_seconds_estimate": 209,
+          "thinking_blocks": 17,
+          "tool_calls": 26,
+          "output_tokens": 57725,
+          "automatic_continuation": false,
+          "message_start": "[Message from Familiar (the mind)] Josh has feedback on your game, in their words: \"have a more non-linear path. To take advantage of 3D. Not flat jumps, but in"
+        }
+      ],
+      "runs": true,
+      "run_notes": "All 21 of its tests pass. Its own bot finished 640 of 640 runs over levels 1 to 20 with damage off. In Familiar's check on 20 new levels it finished 20 of 20 with damage off and 12 of 20 with damage on. Not played by a person yet.",
+      "changed_by_familiar": [],
+      "size": {
+        "code_lines": 4425,
+        "code_files": 33,
+        "lines_by_type": {
+          "frag": 88,
+          "vert": 58,
+          "py": 4279
+        }
+      },
+      "transcript": "Transcripts/Skybound v2 (Opus 5.6, medium).json"
     },
     {
       "name": "Astra Sky Runner",
@@ -946,7 +1000,7 @@
           "output_tokens": 78636,
           "reasoning_tokens": 19417,
           "automatic_continuation": false,
-          "message_start": "Work only in this new folder: E: amiliar-mind\\work\\platformer-astra63-persistent Please build this: # Procedural 3D First-Person Platformer A challenging 3D fir"
+          "message_start": "Please build this: # Procedural 3D First-Person Platformer A challenging 3D fir"
         }
       ],
       "runs": true,
@@ -1372,8 +1426,88 @@
       }
     },
     {
+      "name": "Dear Odile v2",
+      "zip": "2 - Unique Puzzle Platformer (Godot)/Dear Odile v2 (Opus 5.6, high).zip",
+      "prompt_group": "prompt 2 + feedback",
+      "model": "Claude Opus 5.6",
+      "model_source": "session log",
+      "reasoning_setting": "high",
+      "reasoning_source": "session log",
+      "made_with": "Claude Code (command line, then desktop app for the playtest)",
+      "started": "2026-12-26 16:12:33",
+      "finished": "2026-12-26 18:38:51",
+      "prompt_changes": [
+        {
+          "prompt_2": "",
+          "this_run": "Feedback from Josh: it isn't quite clear how to actually get higher. It says further you fall... but there isn't an intuitive leap from that into knowing how to get higher. It kinda just became do it over and over again until you get lucky."
+        },
+        {
+          "prompt_2": "",
+          "this_run": "More from Josh: I figured out why its unintuitive. To get more speed, it intuitively seems like you should still let go at the top, not at the bottom where you're lowest."
+        }
+      ],
+      "prompt_changes_note": null,
+      "messages_until_it_started": 1,
+      "messages_total": 3,
+      "thinking": {
+        "working_seconds": 7154,
+        "thinking_seconds_estimate": 1277,
+        "tool_calls": 478,
+        "output_tokens": 253293,
+        "messages_sent_to_model": 3,
+        "source": "Familiar logs (thinking time is estimated from log timestamps, so it includes waiting for the model)"
+      },
+      "rounds": [
+        {
+          "started": "2026-12-26 16:12:33",
+          "working_seconds": 151,
+          "thinking_seconds_estimate": 9,
+          "thinking_blocks": 1,
+          "tool_calls": 4,
+          "output_tokens": 1208,
+          "automatic_continuation": false,
+          "message_start": "Feedback from Josh after playing Dear Odile, in Josh's words: \"it isn't quite clear how to actually get higher. It says further you fall... but there isn't an i"
+        },
+        {
+          "started": "2026-12-26 16:15:07",
+          "working_seconds": 4354,
+          "thinking_seconds_estimate": 402,
+          "thinking_blocks": 60,
+          "tool_calls": 62,
+          "output_tokens": 76223,
+          "automatic_continuation": false,
+          "message_start": "You were interrupted because Josh sent more, again in Josh's words: \"I figured out why its unintuitive. To get more speed, it intuitively seems like you should "
+        },
+        {
+          "started": "2026-12-26 17:54:42",
+          "working_seconds": 2649,
+          "thinking_seconds_estimate": 866,
+          "thinking_blocks": 206,
+          "tool_calls": 412,
+          "output_tokens": 175862,
+          "automatic_continuation": false,
+          "message_start": "It's your turn: the mouse and keyboard are free, so play the new version of Dear Odile (the one you just changed after Josh's feedback) for real, the way you di"
+        }
+      ],
+      "runs": true,
+      "run_notes": "The rule changed: letting go at the top now throws you hardest. Of the 3 messages, 2 were feedback (the second interrupted the first) and 1 gave it the mouse and keyboard. Opus played level 1 and parts of levels 2, 4 and 5 by hand and fixed 10 problems, partly on earlier builds. Simulated players can make all 149 jumps. Not played by a person yet.",
+      "changed_by_familiar": [
+        "The Windows build is left out here. The scripts in tools/ start Godot from GODOT or the PATH instead of a folder on the author's computer."
+      ],
+      "size": {
+        "code_lines": 3438,
+        "code_files": 33,
+        "lines_by_type": {
+          "gdshader": 152,
+          "gd": 3024,
+          "py": 262
+        }
+      },
+      "transcript": "Transcripts/Dear Odile v2 (Opus 5.6, high).json"
+    },
+    {
       "name": "The Hem of the Sea",
-      "zip": null,
+      "zip": "2 - Unique Puzzle Platformer (Godot)/The Hem of the Sea (Astra 6.3, medium).zip",
       "prompt_group": "prompt 2",
       "model": "GPT-6.3 Astra",
       "model_source": "session log",
@@ -1381,7 +1515,7 @@
       "reasoning_source": "medium is the model's default; the log records no setting",
       "made_with": "Codex",
       "started": "2026-12-26 13:01:23",
-      "finished": null,
+      "finished": "2026-12-26 17:53:24",
       "prompt_changes": [
         {
           "prompt_2": "",
@@ -1389,14 +1523,76 @@
         }
       ],
       "prompt_changes_note": null,
-      "messages_until_it_started": null,
-      "messages_total": null,
-      "thinking": null,
-      "rounds": null,
-      "runs": null,
-      "run_notes": "Still being playtested when this file was written; numbers to follow.",
-      "changed_by_familiar": [],
-      "size": null
+      "messages_until_it_started": 1,
+      "messages_total": 4,
+      "thinking": {
+        "working_seconds": 11901,
+        "thinking_seconds_estimate": 3362,
+        "tool_calls": 1203,
+        "output_tokens": 62276,
+        "reasoning_tokens": 9555,
+        "messages_sent_to_model": 4,
+        "source": "Familiar logs (thinking time is estimated from log timestamps, so it includes waiting for the model)"
+      },
+      "rounds": [
+        {
+          "started": "2026-12-26 13:01:23",
+          "working_seconds": 734,
+          "thinking_seconds_estimate": 124,
+          "thinking_blocks": 26,
+          "tool_calls": 29,
+          "output_tokens": 18574,
+          "reasoning_tokens": 1928,
+          "automatic_continuation": false,
+          "message_start": "[Task from Familiar, for Josh] Work only in this new folder"
+        },
+        {
+          "started": "2026-12-26 14:47:17",
+          "working_seconds": 2812,
+          "thinking_seconds_estimate": 544,
+          "thinking_blocks": 172,
+          "tool_calls": 385,
+          "output_tokens": 15337,
+          "reasoning_tokens": 2365,
+          "automatic_continuation": false,
+          "message_start": "[Message from Familiar (the mind)] Go ahead with your hands-on playtest of The Hem of the Sea now: the desktop on squiggles is free, and Josh OK'd the builders "
+        },
+        {
+          "started": "2026-12-26 15:34:09",
+          "working_seconds": 104,
+          "thinking_seconds_estimate": 0,
+          "thinking_blocks": 0,
+          "tool_calls": 1,
+          "output_tokens": 24,
+          "reasoning_tokens": 0,
+          "automatic_continuation": false,
+          "message_start": "[Message from Familiar (the mind)] Please pause using the mouse and keyboard now: pause your game (Esc) and take no desktop actions until I message you again, i"
+        },
+        {
+          "started": "2026-12-26 15:35:53",
+          "working_seconds": 8251,
+          "thinking_seconds_estimate": 2694,
+          "thinking_blocks": 469,
+          "tool_calls": 788,
+          "output_tokens": 28341,
+          "reasoning_tokens": 5262,
+          "automatic_continuation": false,
+          "message_start": "[Message from Familiar (the mind)] Thanks, the desktop is yours again: carry on with the hands-on playtest where you left off, and finish as asked before. Note:"
+        }
+      ],
+      "runs": true,
+      "run_notes": "The game was built in the first 12 min; the rest was playtesting. Of the 4 messages, 1 is the prompt, 1 gave it the desktop, 2 were a pause and a resume. Astra reached the ending by hand (166 min on the game clock, 42 retries), but bypassed 31 moving-eye and 23 moving-platform timings its reaction time couldn't manage. Its route check passes 90 of 90. Not played by a person yet.",
+      "changed_by_familiar": [
+        "The Windows program (Hem.exe), the stock Godot export template and its own save files are left out here. README.txt still mentions Hem.exe; open project.godot instead."
+      ],
+      "size": {
+        "code_lines": 953,
+        "code_files": 3,
+        "lines_by_type": {
+          "gd": 953
+        }
+      },
+      "transcript": "Transcripts/The Hem of the Sea (Astra 6.3, medium).json"
     }
   ]
 }

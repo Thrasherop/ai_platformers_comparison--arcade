@@ -1,0 +1,21 @@
+{
+  "id": "skybound",
+  "title": "SKYBOUND",
+  "tagline": "Six neon stages above the clouds.",
+  "game": "SKYBOUND (Astra 6.3)",
+  "delivery": "web",
+  "engine": "python",
+  "controls": ["keyboard", "mouse"],
+  "phone": false,
+  "weight": "heavy",
+  "cover": "cover.webp",
+  "colors": ["#0d3b45", "#6bffdf"],
+  "keys": [
+    ["W A S D", "move"],
+    ["Mouse", "look"],
+    ["Space", "jump"],
+    ["Left mouse", "attack or fire"],
+    ["Esc", "pause"]
+  ],
+  "note": "A test bot cleared all 6 stages in 5 of 8 runs."
+}

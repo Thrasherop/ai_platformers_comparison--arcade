@@ -1,0 +1,20 @@
+{
+  "id": "skyhop-v2",
+  "title": "SKYHOP v2",
+  "tagline": "Climb a platform cloud to the portal high above.",
+  "delivery": "web",
+  "engine": "python",
+  "controls": ["keyboard", "mouse"],
+  "phone": false,
+  "weight": "heavy",
+  "cover": "cover.webp",
+  "colors": ["#274a1e", "#8fd0ff"],
+  "keys": [
+    ["W A S D", "move"],
+    ["Mouse", "look"],
+    ["Space", "jump"],
+    ["Left mouse", "attack or fire"],
+    ["Esc", "pause"]
+  ],
+  "note": "Follow-up: make it a climbing cloud of platforms, not a flat line. A test bot cleared level 1 in 8 of 8 runs but never got past level 5."
+}

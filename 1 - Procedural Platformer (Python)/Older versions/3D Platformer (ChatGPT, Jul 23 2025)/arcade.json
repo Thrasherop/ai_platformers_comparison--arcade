@@ -1,0 +1,9 @@
+{
+  "id": "chatgpt-2025-07-23-20-44",
+  "title": "3D Platformer",
+  "game": "3 - mouse look (9.12 PM)",
+  "delivery": "download",
+  "note": "Draws its 3D without OpenGL. The first version was unplayable; this is the third.",
+  "tagline": "A procedural first-person platformer.",
+  "engine": "python"
+}

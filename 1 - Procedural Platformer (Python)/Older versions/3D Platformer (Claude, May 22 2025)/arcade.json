@@ -1,0 +1,20 @@
+{
+  "id": "platformer-claude-may-2025",
+  "title": "3D Platformer (Claude, May 2025)",
+  "tagline": "A procedural first-person platformer.",
+  "game": "2 - after Continue",
+  "delivery": "web",
+  "engine": "python",
+  "controls": ["keyboard", "mouse"],
+  "phone": false,
+  "weight": "heavy",
+  "cover": "cover.webp",
+  "colors": ["#5b2f22", "#7fcf80"],
+  "keys": [
+    ["W A S D", "move"],
+    ["Mouse", "look"],
+    ["Space", "jump"],
+    ["Esc", "pause"]
+  ],
+  "note": "The first reply stopped partway, so it needed one \"Continue\"."
+}
