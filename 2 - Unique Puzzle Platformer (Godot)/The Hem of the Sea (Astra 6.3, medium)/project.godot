@@ -1,0 +1,16 @@
+config_version=5
+[application]
+config/name="The Hem of the Sea"
+run/main_scene="res://Stage.tscn"
+config/use_custom_user_dir=false
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=900
+window/size/window_width_override=1152
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+[physics]
+common/physics_ticks_per_second=120
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.05,0.06,0.14,1)
