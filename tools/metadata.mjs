@@ -8,7 +8,7 @@ const variant = (g) => /follow-up|feedback/.test(g) ? 'second version, after fee
 const words = (x) => typeof x === 'string' && x.trim() ? x.trim() : null;
 // Everything else there is to know, for the information panel.
 function details(g, written) {
-  const t = g.thinking && typeof g.thinking === 'object' ? g.thinking : {}, rounds = Array.isArray(g.rounds) ? g.rounds : [], hand = g.changed_by_hand ?? g.changed_by_familiar;
+  const t = g.thinking && typeof g.thinking === 'object' ? g.thinking : {}, rounds = Array.isArray(g.rounds) ? g.rounds : [], hand = g.changed_by_hand;
   return {
     where: words((g.made_with ?? '').replace(/ chat "[^"]*"/g, ' chat')), model_source: words(g.model_source), reasoning_source: g.reasoning_setting ? words(g.reasoning_source) : null, started: words(g.started), finished: words(g.finished),
     // each difference as { from, to }: an empty "from" is something added, an empty "to" something left out

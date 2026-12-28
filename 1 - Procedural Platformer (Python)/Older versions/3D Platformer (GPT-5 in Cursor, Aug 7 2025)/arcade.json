@@ -5,5 +5,6 @@
   "delivery": "download",
   "note": "Playable after the first prompt. Needs a small fix to start on newer versions of Python.",
   "tagline": "A procedural first-person platformer.",
-  "engine": "python"
+  "engine": "python",
+  "publish": ["transcript"]
 }

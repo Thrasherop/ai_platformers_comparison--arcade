@@ -17,5 +17,6 @@
     ["Left mouse", "attack or fire"],
     ["Esc", "pause"]
   ],
-  "note": "A test bot cleared all 6 stages in 5 of 8 runs."
+  "note": "A test bot cleared all 6 stages in 5 of 8 runs.",
+  "publish": ["transcript"]
 }

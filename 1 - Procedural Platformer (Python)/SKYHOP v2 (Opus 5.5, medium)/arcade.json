@@ -16,5 +16,6 @@
     ["Left mouse", "attack or fire"],
     ["Esc", "pause"]
   ],
-  "note": "Follow-up: make it a climbing cloud of platforms, not a flat line. A test bot cleared level 1 in 8 of 8 runs but never got past level 5."
+  "note": "Follow-up: make it a climbing cloud of platforms, not a flat line. A test bot cleared level 1 in 8 of 8 runs but never got past level 5.",
+  "publish": ["transcript"]
 }

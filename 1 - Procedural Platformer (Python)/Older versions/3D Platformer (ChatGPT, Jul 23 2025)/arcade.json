@@ -5,5 +5,6 @@
   "delivery": "download",
   "note": "Draws its 3D without OpenGL. The first version was unplayable; this is the third.",
   "tagline": "A procedural first-person platformer.",
-  "engine": "python"
+  "engine": "python",
+  "publish": ["transcript"]
 }

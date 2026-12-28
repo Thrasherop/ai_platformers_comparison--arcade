@@ -17,5 +17,6 @@
     ["R", "retry"],
     ["Esc or P", "pause"]
   ],
-  "note": "Played and extended over several sessions, so its time and size aren't comparable with one-prompt entries."
+  "note": "Played and extended over several sessions, so its time and size aren't comparable with one-prompt entries.",
+  "publish": ["transcript"]
 }

@@ -16,5 +16,6 @@
     ["Left mouse", "attack or fire"],
     ["Esc", "pause"]
   ],
-  "note": "Follow-up: make it a climbing cloud of platforms, not a flat line. A test bot cleared 6 stages in 8 of 8 runs."
+  "note": "Follow-up: make it a climbing cloud of platforms, not a flat line. A test bot cleared 6 stages in 8 of 8 runs.",
+  "publish": ["transcript"]
 }

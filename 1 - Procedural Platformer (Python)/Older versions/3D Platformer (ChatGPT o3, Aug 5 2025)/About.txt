@@ -3,4 +3,4 @@
 From the ChatGPT chat "Playable 3D Platformer MVP", Aug 5, 2025, 10:34 PM Utah time. Same prompt as the Dec 2026 runs. The folder it was kept in is named o3.
 1 crashes at start. 2 starts, but the screen is almost all black because its own code clears the camera perspective every frame.
 
-To play a version: open its folder and run Play.cmd (added by Familiar, like the requirements.txt next to this file; needs Python on Windows).
+To play a version: open its folder and run Play.cmd (added later, like the requirements.txt next to this file; needs Python on Windows).

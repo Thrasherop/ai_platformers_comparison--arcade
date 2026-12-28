@@ -115,7 +115,7 @@ Changed because of it:
 
 ## 8. Changed after the first human played it
 
-Josh: *"It isn't quite clear how to actually get higher... it kinda just became do it over and
+The player: *"It isn't quite clear how to actually get higher... it kinda just became do it over and
 over again until you get lucky."* And then the reason: *"To get more speed, it intuitively seems
 like you should still let go at the top, not at the bottom where you're lowest."*
 

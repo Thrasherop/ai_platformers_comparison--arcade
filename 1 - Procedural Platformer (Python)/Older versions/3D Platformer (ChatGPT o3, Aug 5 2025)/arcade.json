@@ -5,5 +5,6 @@
   "delivery": "download",
   "note": "Starts, but the screen is almost all black because of a camera bug.",
   "tagline": "A procedural first-person platformer.",
-  "engine": "python"
+  "engine": "python",
+  "publish": ["transcript"]
 }

@@ -18,5 +18,6 @@
     ["Esc", "pause"]
   ],
   "note": "Changed after two messages of feedback: letting go at the top now throws you highest. A third message gave the model the mouse and keyboard to play it.",
-  "web_note": "The web version is missing the desktop version's ink-outline effect."
+  "web_note": "The web version is missing the desktop version's ink-outline effect.",
+  "publish": ["transcript"]
 }

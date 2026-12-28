@@ -16,5 +16,6 @@
     ["Space", "jump"],
     ["Esc", "pause"]
   ],
-  "note": "The first reply stopped partway, so it needed one \"Continue\"."
+  "note": "The first reply stopped partway, so it needed one \"Continue\".",
+  "publish": ["transcript"]
 }

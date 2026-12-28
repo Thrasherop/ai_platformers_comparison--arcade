@@ -16,5 +16,6 @@
     ["Left mouse", "attack or fire"],
     ["Esc", "pause"]
   ],
-  "note": "Its own bot finished 96 of 96 courses."
+  "note": "Its own bot finished 96 of 96 courses.",
+  "publish": ["transcript"]
 }

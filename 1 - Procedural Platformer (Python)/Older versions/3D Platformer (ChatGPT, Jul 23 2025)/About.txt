@@ -3,4 +3,4 @@
 From the ChatGPT chat "Implement platformer game", July 23, 2025, 8:44 to 9:12 PM Utah time. ChatGPT worked in its own environment and handed over zips; which model is not recorded.
 It draws with tkinter instead of OpenGL. All three versions start.
 
-To play a version: open its folder and run Play.cmd (added by Familiar, like the requirements.txt next to this file; needs Python on Windows).
+To play a version: open its folder and run Play.cmd (added later, like the requirements.txt next to this file; needs Python on Windows).

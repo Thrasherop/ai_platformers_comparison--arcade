@@ -24,8 +24,9 @@
       "title": "The earlier, longer version of the Python prompt",
       "made_in": "Python with OpenGL",
       "about": "An 11-section specification from May 2025. It led to the shorter prompt above.",
-      "folder": "1 - Procedural Platformer (Python)",
-      "match": "earlier"
+      "folder": "1 - Procedural Platformer (Python)/Older versions",
+      "match": "earlier",
+      "publish": true
     }
   ]
 }

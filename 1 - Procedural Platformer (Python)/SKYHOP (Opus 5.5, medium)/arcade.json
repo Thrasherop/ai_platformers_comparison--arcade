@@ -17,5 +17,6 @@
     ["Left mouse", "attack or fire"],
     ["Esc", "pause"]
   ],
-  "note": "One prompt, no changes since."
+  "note": "One prompt, no changes since.",
+  "publish": ["transcript"]
 }

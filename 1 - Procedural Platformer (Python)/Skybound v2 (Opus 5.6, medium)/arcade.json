@@ -16,5 +16,6 @@
     ["Left mouse", "attack or fire"],
     ["Esc", "pause"]
   ],
-  "note": "Follow-up: make it a climbing cloud of platforms, not a flat line. In 20 new levels its bot finished 20 with damage off and 12 with damage on."
+  "note": "Follow-up: make it a climbing cloud of platforms, not a flat line. In 20 new levels its bot finished 20 with damage off and 12 with damage on.",
+  "publish": ["transcript"]
 }
