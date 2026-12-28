@@ -8,6 +8,7 @@
   "phone": false,
   "weight": "medium",
   "cover": "arcade/cover.webp",
+  "cabinet": {"file": "arcade/cabinet.glb", "font": "round", "title_color": "#1b2236", "maker_color": "#f6eedc", "designed_by": "Claude Opus 5.6 (high)", "modelled_by": "GPT-6.3 Astra (high)"},
   "colors": ["#27406b", "#f0a13c"],
   "keys": [
     ["W A S D", "move"],
