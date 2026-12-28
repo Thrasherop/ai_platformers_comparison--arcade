@@ -1,6 +1,6 @@
 3D PLATFORMER, from the claude.ai chat "Building a 3D Platformer Game in Python"
 May 22, 2025, 3:26 PM to 3:57 PM Utah time. An earlier, longer version of prompt 1.
-Every message Josh sent in that chat, in order:
+Every message sent in that chat, in order:
 
 [2025-05-22 21:26 UTC]
 Please write the following code challenge in Python/OpenGL:

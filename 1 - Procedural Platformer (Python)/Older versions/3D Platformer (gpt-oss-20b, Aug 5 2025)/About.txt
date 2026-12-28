@@ -5,4 +5,4 @@ OpenAI gpt-oss-20b, Aug 5, 2025, Utah time.
 3 is a fresh start in LM Studio with reasoning effort high (9:29 PM to 10:32 PM). It starts.
 Tested with current library versions.
 
-To play a version: open its folder and run Play.cmd (added by Familiar, like the requirements.txt next to this file; needs Python on Windows).
+To play a version: open its folder and run Play.cmd (added later, like the requirements.txt next to this file; needs Python on Windows).

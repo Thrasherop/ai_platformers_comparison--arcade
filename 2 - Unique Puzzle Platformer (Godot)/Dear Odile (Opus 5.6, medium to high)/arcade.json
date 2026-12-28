@@ -18,5 +18,6 @@
     ["R", "retry"],
     ["Esc", "pause"]
   ],
-  "web_note": "The web version is missing the desktop version's ink-outline effect."
+  "web_note": "The web version is missing the desktop version's ink-outline effect.",
+  "publish": ["transcript"]
 }

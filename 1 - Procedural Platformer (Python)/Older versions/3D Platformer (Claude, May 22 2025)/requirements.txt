@@ -1,4 +1,4 @@
-# Added by Familiar so it installs on current Python.
+# Added later so it installs on current Python.
 pygame>=2.5
 PyOpenGL>=3.1.7
 numpy

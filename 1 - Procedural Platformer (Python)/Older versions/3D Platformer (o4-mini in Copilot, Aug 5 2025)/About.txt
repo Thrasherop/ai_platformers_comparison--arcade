@@ -4,4 +4,4 @@ Aug 5, 2025, 8:22 to 8:29 PM Utah time, in VS Code Copilot Chat.
 Its folder is named "procedural-platformer_gpt-oss20b_copilot", but Copilot recorded o4-mini for the session that wrote every file.
 It does not start: main.py has an indentation error.
 
-To play a version: open its folder and run Play.cmd (added by Familiar, like the requirements.txt next to this file; needs Python on Windows).
+To play a version: open its folder and run Play.cmd (added later, like the requirements.txt next to this file; needs Python on Windows).

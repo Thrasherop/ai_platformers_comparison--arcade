@@ -16,5 +16,6 @@
     ["Space", "jump"],
     ["Esc", "pause"]
   ],
-  "note": "One file. Started on the first reply; three more messages fixed the movement."
+  "note": "One file. Started on the first reply; three more messages fixed the movement.",
+  "publish": ["transcript"]
 }

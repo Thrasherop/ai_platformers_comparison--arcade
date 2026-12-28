@@ -16,5 +16,6 @@
     ["Left mouse", "attack or fire"],
     ["Esc", "pause"]
   ],
-  "note": "Its own bot finished 64 of 64 levels with damage off, and 24 of 64 with damage on."
+  "note": "Its own bot finished 64 of 64 levels with damage off, and 24 of 64 with damage on.",
+  "publish": ["transcript"]
 }

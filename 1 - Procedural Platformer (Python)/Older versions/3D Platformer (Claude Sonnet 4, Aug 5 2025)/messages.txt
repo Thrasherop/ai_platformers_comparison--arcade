@@ -1,6 +1,6 @@
 3D PLATFORMER, from the claude.ai chat "Procedural 3D First-Person Platformer"
 Aug 5, 2025, 10:34 PM to 10:46 PM Utah time. Exactly the prompt 1 used in Dec 2026.
-Every message Josh sent in that chat, in order:
+Every message sent in that chat, in order:
 
 [2025-08-06 04:34 UTC]
 Please build this: # Procedural 3D First-Person Platformer

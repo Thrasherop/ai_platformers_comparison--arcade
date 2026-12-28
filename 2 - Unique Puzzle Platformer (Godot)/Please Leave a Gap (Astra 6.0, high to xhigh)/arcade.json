@@ -17,5 +17,6 @@
     ["R", "retry"],
     ["H", "hint"]
   ],
-  "note": "Extended after two more messages: the first version's levels were too alike."
+  "note": "Extended after two more messages: the first version's levels were too alike.",
+  "publish": ["transcript"]
 }
