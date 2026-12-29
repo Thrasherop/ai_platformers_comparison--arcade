@@ -1,10 +1,23 @@
 {
   "id": "gpt-oss-20b-2025-08-05-21-28",
-  "title": "3D Platformer",
+  "title": "3D Platformer (gpt-oss-20b, LM Studio)",
   "entry": "procedural-platformer-gptoss20b (LM Studio)",
-  "delivery": "download",
-  "note": "The same home-PC model in a different app, with reasoning set to high.",
-  "tagline": "A procedural first-person platformer.",
+  "delivery": "web",
   "engine": "python",
+  "controls": ["keyboard", "mouse"],
+  "phone": false,
+  "weight": "heavy",
+  "cover": "cover.webp",
+  "colors": ["#5b2f22", "#ff5050"],
+  "keys": [
+    ["W A S D", "move"],
+    ["Mouse", "look"],
+    ["Space", "jump, twice in the air"],
+    ["R", "again, when out of lives"],
+    ["Esc", "pause"]
+  ],
+  "note": "The same home-PC model in a different app, with reasoning set to high.",
+  "web_note": "The game's files are unchanged. If you fall, you fall forever: keep W held, because passing the exit counts even in mid-air. One touch of an enemy can take all lives, R doesn't give them back, and the score stays at 0.",
+  "tagline": "A procedural first-person platformer.",
   "publish": ["transcript"]
 }
