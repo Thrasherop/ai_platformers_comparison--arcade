@@ -9,6 +9,7 @@
   "phone": false,
   "weight": "heavy",
   "cover": "cover.webp",
+  "cabinet": {"file": "cabinet.glb", "font": "wide", "title_color": "#FFFF72", "maker_color": "#D3E2D5", "designed_by": "GPT-6.3 Astra (high)", "modelled_by": "GPT-6.3 Astra (high)"},
   "colors": ["#5b2f22", "#ff9e6b"],
   "keys": [
     ["W A S D", "move"],
