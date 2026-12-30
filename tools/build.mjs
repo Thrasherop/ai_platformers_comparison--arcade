@@ -47,6 +47,8 @@ const MAKE = {
     const work = path.join(CACHE, 'godot', id), had = walk(work, JUNK), now = new Set(walk(src, JUNK).map((f) => path.relative(src, f)));
     for (const f of had) if (!now.has(path.relative(work, f)) && !/\.(import|uid)$/.test(f)) fs.rmSync(f);
     fs.cpSync(src, work, { recursive: true, filter: (f) => !skip(src, f, m) });
+    // A change that only the browser needs, such as another place for saved games. The game's own files stay as they are.
+    for (const c of m.web_changes ?? []) { const at = path.join(work, c.file), t = fs.readFileSync(at, 'utf8'); if (t.split(c.from).length !== 2) throw new Error(`web_changes: ${c.file} doesn't have this exactly once: ${c.from}`); fs.writeFileSync(at, t.replace(c.from, () => c.to)); }
     const presets = path.join(work, 'export_presets.cfg'); if (!here(presets) || !/^name="Web"$/m.test(fs.readFileSync(presets, 'utf8'))) fs.copyFileSync(path.join(import.meta.dirname, 'godot-web-preset.cfg'), presets);
     const godot = process.env.GODOT ?? 'godot'; fs.mkdirSync(to, { recursive: true });
     run(godot, ['--headless', '--path', work, '--import'], work); run(godot, ['--headless', '--path', work, '--export-release', 'Web', path.join(to, 'index.html')], work);
