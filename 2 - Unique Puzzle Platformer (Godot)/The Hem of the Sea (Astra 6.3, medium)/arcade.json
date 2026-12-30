@@ -19,6 +19,7 @@
     ["Esc", "pause"]
   ],
   "note": "Built in 12 minutes; the rest of its time was playtesting. The model reached the ending by hand, but skipped some timings it was too slow for.",
-  "web_note": "The web version forgets your progress when you close the page; the desktop version saves it.",
+  "web_note": "Changed for the browser: one line, where it keeps your progress. The original saves beside its own program, which a browser doesn't have.",
+  "web_changes": [{"file": "Stage.gd", "from": "OS.get_executable_path().get_base_dir()+\"/\"", "to": "\"user://\""}],
   "publish": ["transcript"]
 }

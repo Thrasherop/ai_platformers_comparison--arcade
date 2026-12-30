@@ -3,6 +3,6 @@
   "title": "3D Platformer",
   "cabinet": {"file": "cabinet.glb", "font": "round", "title_color": "#F1F6FF", "maker_color": "#80D9FF", "designed_by": "GPT-6.3 Astra (high)", "modelled_by": "GPT-6.3 Astra (high)"},
   "delivery": "none",
-  "note": "Unfinished: a rate limit stopped it with parts of the game missing.",
+  "note": "Never finished: the AI was cut off while making it in 2025, so parts of the game are missing.",
   "publish": ["transcript"]
 }
