@@ -17,6 +17,6 @@
     ["Space", "jump"],
     ["Esc", "pause"]
   ],
-  "note": "The first reply stopped partway, so it needed one \"Continue\".",
+  "note": "The AI broke off its first answer partway while making it, and went on when asked to.",
   "publish": ["transcript"]
 }
