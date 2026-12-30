@@ -1,6 +1,7 @@
 {
   "id": "chatgpt-2025-07-23-20-44",
   "title": "3D Platformer",
+  "cabinet": {"file": "cabinet.glb", "font": "round", "title_color": "#87CEEB", "maker_color": "#FFFFFF", "designed_by": "GPT-6.3 Astra (high)", "modelled_by": "GPT-6.3 Astra (high)"},
   "game": "3 - mouse look (9.12 PM)",
   "delivery": "download",
   "note": "Draws its 3D without OpenGL. The first version was unplayable; this is the third.",

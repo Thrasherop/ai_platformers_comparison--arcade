@@ -1,6 +1,7 @@
 {
   "id": "o3-2025-08-05-22-34",
   "title": "3D Platformer",
+  "cabinet": {"file": "cabinet.glb", "font": "round", "title_color": "#F4F3DF", "maker_color": "#65FF65", "designed_by": "GPT-6.3 Astra (high)", "modelled_by": "GPT-6.3 Astra (high)"},
   "game": "2 - after fixes",
   "delivery": "download",
   "note": "Starts, but the screen is almost all black because of a camera bug.",

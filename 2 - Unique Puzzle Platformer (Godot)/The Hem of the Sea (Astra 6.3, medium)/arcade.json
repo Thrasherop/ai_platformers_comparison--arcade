@@ -8,6 +8,7 @@
   "phone": false,
   "weight": "medium",
   "cover": "arcade/cover.webp",
+  "cabinet": {"file": "arcade/cabinet.glb", "font": "round", "title_color": "#FFE4AE", "maker_color": "#60F3CB", "designed_by": "GPT-6.3 Astra (high)", "modelled_by": "GPT-6.3 Astra (high)"},
   "colors": ["#123a4a", "#f2b84b"],
   "keys": [
     ["W A S D", "move"],

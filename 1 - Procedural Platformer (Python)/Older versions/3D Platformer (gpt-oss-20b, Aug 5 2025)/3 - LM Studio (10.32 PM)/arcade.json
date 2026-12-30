@@ -1,6 +1,7 @@
 {
   "id": "gpt-oss-20b-2025-08-05-21-28",
   "title": "3D Platformer",
+  "cabinet": {"file": "cabinet.glb", "font": "round", "title_color": "#FFFFFF", "maker_color": "#80B3FF", "designed_by": "GPT-6.3 Astra (high)", "modelled_by": "GPT-6.3 Astra (high)"},
   "entry": "procedural-platformer-gptoss20b (LM Studio)",
   "delivery": "download",
   "note": "The same home-PC model in a different app, with reasoning set to high.",

@@ -8,6 +8,7 @@
   "phone": false,
   "weight": "medium",
   "cover": "arcade/cover.webp",
+  "cabinet": {"file": "arcade/cabinet.glb", "font": "round", "title_color": "#ffd08a", "maker_color": "#f6eedc", "designed_by": "Claude Opus 5.6 (high)", "modelled_by": "GPT-6.3 Astra (high)"},
   "colors": ["#27406b", "#e4572e"],
   "note": "One prompt. The model played the whole game by keyboard. Its time includes about 15 minutes waiting for permission clicks.",
   "keys": [

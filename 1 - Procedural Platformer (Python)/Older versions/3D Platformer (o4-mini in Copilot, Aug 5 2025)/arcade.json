@@ -1,6 +1,7 @@
 {
   "id": "o4-mini-2025-08-05-20-22",
   "title": "3D Platformer",
+  "cabinet": {"file": "cabinet.glb", "font": "round", "title_color": "#80B3FF", "maker_color": "#E3EEFF", "designed_by": "GPT-6.3 Astra (high)", "modelled_by": "GPT-6.3 Astra (high)"},
   "delivery": "none",
   "note": "Never started: the final file has a syntax error.",
   "publish": ["transcript"]

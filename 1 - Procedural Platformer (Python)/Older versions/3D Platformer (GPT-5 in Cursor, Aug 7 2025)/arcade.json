@@ -1,6 +1,7 @@
 {
   "id": "gpt-5-2025-08-07-14-01",
   "title": "3D Platformer",
+  "cabinet": {"file": "cabinet.glb", "font": "round", "title_color": "#FFE633", "maker_color": "#99CCFF", "designed_by": "GPT-6.3 Astra (high)", "modelled_by": "GPT-6.3 Astra (high)"},
   "game": "2 - starts on current Python",
   "delivery": "download",
   "note": "Playable after the first prompt. Needs a small fix to start on newer versions of Python.",
