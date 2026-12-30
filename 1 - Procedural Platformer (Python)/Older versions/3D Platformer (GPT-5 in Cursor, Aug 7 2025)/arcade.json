@@ -1,11 +1,25 @@
 {
   "id": "gpt-5-2025-08-07-14-01",
-  "title": "3D Platformer",
-  "cabinet": {"file": "cabinet.glb", "font": "round", "title_color": "#FFE633", "maker_color": "#99CCFF", "designed_by": "GPT-6.3 Astra (high)", "modelled_by": "GPT-6.3 Astra (high)"},
+  "title": "3D Platformer (GPT-5)",
   "game": "2 - starts on current Python",
-  "delivery": "download",
-  "note": "Playable after the first prompt. Needs a small fix to start on newer versions of Python.",
-  "tagline": "A procedural first-person platformer.",
+  "delivery": "web",
   "engine": "python",
+  "controls": ["keyboard", "mouse"],
+  "phone": false,
+  "weight": "heavy",
+  "cover": "cover.webp",
+  "cabinet": {"file": "cabinet.glb", "font": "round", "title_color": "#FFE633", "maker_color": "#99CCFF", "designed_by": "GPT-6.3 Astra (high)", "modelled_by": "GPT-6.3 Astra (high)"},
+  "colors": ["#5b2f22", "#7fcf80"],
+  "keys": [
+    ["W A S D", "move"],
+    ["Mouse", "look, but reversed"],
+    ["Space", "jump, twice in the air"],
+    ["Click", "hit an enemy"],
+    ["R", "back to the start"],
+    ["Esc", "pause"]
+  ],
+  "note": "Playable after the first prompt. Changed by hand: two lines of player.py, the starting values of position and velocity, because Python 3.11 and newer refuse to start the original. Nothing else.",
+  "web_note": "The course starts behind you, so turn around first. Looking left, right, up and down is reversed from where you walk. On the ground you only creep; you get ahead by jumping. In the browser Esc pauses; on the desktop it also closes the game.",
+  "tagline": "A procedural first-person platformer.",
   "publish": ["transcript"]
 }

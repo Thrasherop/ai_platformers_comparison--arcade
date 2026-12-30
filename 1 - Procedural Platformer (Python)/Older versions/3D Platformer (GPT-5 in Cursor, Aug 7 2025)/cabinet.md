@@ -1,4 +1,4 @@
-# The box 3D Platformer stands in
+# The box 3D Platformer (GPT-5) stands in
 
 Designed by GPT-6.3 Astra (high), from the game's own files and pictures of it. Modelled by GPT-6.3 Astra (high) with a Blender script, from the brief below. The model that made the game isn't available any more.
 

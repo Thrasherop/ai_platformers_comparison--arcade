@@ -1,4 +1,4 @@
-# The box 3D Platformer stands in
+# The box 3D Platformer (gpt-oss-20b, LM Studio) stands in
 
 Designed by GPT-6.3 Astra (high), from the game's own files and pictures of it. Modelled by GPT-6.3 Astra (high) with a Blender script, from the brief below. The model that made the game couldn't be asked.
 
