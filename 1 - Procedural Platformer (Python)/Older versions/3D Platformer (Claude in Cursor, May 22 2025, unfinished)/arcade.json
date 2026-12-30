@@ -1,6 +1,7 @@
 {
   "id": "claude-2025-05-22-14-44",
   "title": "3D Platformer",
+  "cabinet": {"file": "cabinet.glb", "font": "round", "title_color": "#F1F6FF", "maker_color": "#80D9FF", "designed_by": "GPT-6.3 Astra (high)", "modelled_by": "GPT-6.3 Astra (high)"},
   "delivery": "none",
   "note": "Unfinished: a rate limit stopped it with parts of the game missing.",
   "publish": ["transcript"]

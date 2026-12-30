@@ -4,6 +4,7 @@
   "game": "game",
   "delivery": "download",
   "cover": "cover.webp",
+  "cabinet": {"file": "cabinet.glb", "font": "pixel", "title_color": "#101126", "maker_color": "#ffffff", "designed_by": "GPT-6.3 Astra (high)", "modelled_by": "GPT-6.3 Astra (high)"},
   "note": "Starts, but only the health bar and some boxes showed in a quick test.",
   "web_note": "In a quick browser test it behaves the same way, so it has no Play button.",
   "tagline": "A procedural first-person platformer.",

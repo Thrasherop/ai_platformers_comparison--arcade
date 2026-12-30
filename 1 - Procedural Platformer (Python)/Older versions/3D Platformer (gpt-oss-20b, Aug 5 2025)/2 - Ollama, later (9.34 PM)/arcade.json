@@ -1,6 +1,7 @@
 {
   "id": "gpt-oss-20b-2025-08-05-16-07",
   "title": "3D Platformer",
+  "cabinet": {"file": "cabinet.glb", "font": "wide", "title_color": "#FFD293", "maker_color": "#93BDFF", "designed_by": "GPT-6.3 Astra (high)", "modelled_by": "GPT-6.3 Astra (high)"},
   "entry": "procedural-platformer-gptoss20b (Ollama)",
   "delivery": "download",
   "note": "Made with a model running on a home PC. It took five messages before it started.",
