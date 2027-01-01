@@ -140,7 +140,7 @@ moved to where a good throw comes down (drafts 1, 2, 5), and five ledges came sl
 
 Teaching, in order: a pale comma performs the move at the first wall that can't be jumped; a bead
 marks the top of your line, with dots rising to the height it will throw you; and the game
-says "too soon" or "held on past the top" until you have made five good throws.
+says "too soon" or "held on past the top". After five good throws the words, the bead and the dots all go.
 
 ## 9. The new throw, played by hand
 

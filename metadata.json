@@ -1492,7 +1492,8 @@
       "runs": true,
       "run_notes": "The rule changed: letting go at the top now throws you hardest. Of the 3 messages, 2 were feedback (the second interrupted the first) and 1 gave it the mouse and keyboard. Opus played level 1 and parts of levels 2, 4 and 5 by hand and fixed 10 problems, partly on earlier builds. Simulated players can make all 149 jumps. Not played by a person yet.",
       "changed_by_hand": [
-        "The Windows build is left out here. The scripts in tools/ start Godot from GODOT or the PATH instead of a folder on the author's computer."
+        "The Windows build is left out here. The scripts in tools/ start Godot from GODOT or the PATH instead of a folder on the author's computer.",
+        "Later, after a player asked: the yellow ball that marks where to let go now disappears together with the hint's words, after five good throws."
       ],
       "size": {
         "code_lines": 3438,
