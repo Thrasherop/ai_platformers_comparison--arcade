@@ -17,6 +17,7 @@ var hop := 0.0
 var inkc := 1.0
 var full := Color(); var empty := Color()
 var ghost := false
+var teach := true                 ## show the bead, the dots and the cap; off once the player has it
 var bead: MeshInstance3D          ## the top of your line: let go here
 var dots: Array[MeshInstance3D] = []
 var cap: MeshInstance3D           ## how high it will throw you
@@ -111,7 +112,8 @@ func _make_marks() -> void:
 
 func _marks(dt: float) -> void:
 	var at := Vector3.ZERO; var v := 0.0
-	if pl.line and pl.top_s >= 0.0 and (pl.top_s - pl.ls) * pl.ldir > -.001:
+	if not teach: pass
+	elif pl.line and pl.top_s >= 0.0 and (pl.top_s - pl.ls) * pl.ldir > -.001:
 		at = pl.line.pos_at(pl.top_s, pl.lxi); v = pl.throw_v
 	elif not pl.line and not pl.grounded and not pl.dead and pl.ink > 0 and pl.vel.y < -4.0:
 		at = pl.tp[pl.dep] if pl.dep < pl.tp.size() else Vector3.ZERO

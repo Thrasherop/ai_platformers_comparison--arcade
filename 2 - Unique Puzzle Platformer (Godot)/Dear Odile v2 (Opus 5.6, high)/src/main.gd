@@ -259,9 +259,10 @@ func _let_go(_thrown: bool) -> void:
 
 func _tips(dt: float) -> void:
 	tip_t -= dt
+	skin.teach = throws < 5
 	var s := ""; var hot := false
 	if pl.line and pl.no_fall: tip_s = "fall first, then hold"; tip_t = 1.4
-	if mode == "play" and lvl.idx >= 1 and throws < 5 and not pl.dead:
+	if mode == "play" and lvl.idx >= 1 and skin.teach and not pl.dead:
 		if pl.line and pl.top_s >= 0.0:
 			hot = pl.climbed() > .8 and pl.lift > 0.0
 			s = "let go!" if hot else ("hold" if pl.lift > 0.0 else "")
